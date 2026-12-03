@@ -1,0 +1,21 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python / uv / Virtualenv
+__pycache__/
+*.py[cod]
+.venv/
+.uv_cache/
+
+# Node / Build
+node_modules/
+dist/
+
+# Environment & Logs
+.env
+.env.local
+*.log
