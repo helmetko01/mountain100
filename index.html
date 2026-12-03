@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALPINE 100 — 대한민국 명산 탐색 & 고산 기상 대시보드</title>
+  <meta name="description" content="산의 고도, 지형, 기상 변화, 등산 코스 정보를 직관적으로 탐색하는 인터랙티브 알피니즘 웹 애플리케이션" />
+
+  <!-- Fonts: Pretendard, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./styles/variables.css" />
+  <link rel="stylesheet" href="./styles/main.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <!-- Glassmorphism Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="brand" aria-label="ALPINE 100 홈">
+        <span class="brand-icon" aria-hidden="true">
+          <i data-lucide="mountain-snow"></i>
+        </span>
+        <span class="brand-text">ALPINE<span class="brand-accent">100</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="주 메뉴">
+        <a href="#explorer" class="nav-link">명산 탐색</a>
+        <a href="#dashboard" class="nav-link">고도·기상 시뮬레이터</a>
+        <a href="#gallery" class="nav-link">산행 갤러리</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="다크 모드 전환" title="테마 전환">
+          <i data-lucide="moon" id="theme-icon-moon"></i>
+          <i data-lucide="sun" id="theme-icon-sun" class="hidden"></i>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="메뉴 열기" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Nav -->
+    <div class="mobile-nav hidden" id="mobile-nav">
+      <a href="#explorer" class="mobile-nav-link">명산 탐색</a>
+      <a href="#dashboard" class="mobile-nav-link">고도·기상 시뮬레이터</a>
+      <a href="#gallery" class="mobile-nav-link">산행 갤러리</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section (Multi-layer Parallax) -->
+    <section class="hero" id="hero">
+      <div class="hero-parallax-bg" data-parallax-speed="0.35">
+        <img
+          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85"
+          alt="웅장한 고산 능선과 운해"
+          class="hero-bg-img"
+        />
+        <div class="hero-gradient-overlay"></div>
+      </div>
+
+      <!-- Decorative SVG Mountain Ridge Layers for Parallax Depth -->
+      <svg class="hero-ridge-layer hero-ridge-back" data-parallax-speed="0.2" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,224L120,186.7C240,149,480,75,720,96C960,117,1200,235,1320,261.3L1440,288L1440,320L0,320Z"></path>
+      </svg>
+      <svg class="hero-ridge-layer hero-ridge-front" data-parallax-speed="0.1" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,192L96,170.7C192,149,384,107,576,128C768,149,960,235,1152,229.3C1344,224,1440,128,1440,128L1440,240L0,240Z"></path>
+      </svg>
+
+      <div class="container hero-content" data-parallax-speed="-0.12">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span class="mono-text">LIVE ALPINE TELEMETRY · 37.5665° N, 126.9780° E</span>
+        </div>
+
+        <h1 class="hero-title">
+          고도를 넘는 순간,<br />
+          <span class="text-gradient">대자연의 능선</span>이 열린다
+        </h1>
+
+        <p class="hero-subtitle">
+          해발 고도별 기상 변화부터 암릉·설산 코스, 실시간 고도 프로필까지.<br />
+          데이터와 감각으로 설계된 대한민국 명산 아카이브를 탐색하세요.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#explorer" class="btn btn-primary">
+            <span>코스 탐색하기</span>
+            <i data-lucide="arrow-down-right"></i>
+          </a>
+          <a href="#dashboard" class="btn btn-glass">
+            <i data-lucide="thermometer-snowflake"></i>
+            <span>고도-기온 시뮬레이터</span>
+          </a>
+        </div>
+
+        <!-- Real-time Featured Peaks Summary Widget -->
+        <div class="hero-widget-grid" id="hero-summary-widget" aria-label="실시간 주요 명산 요약">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+
+      <a href="#explorer" class="scroll-indicator" aria-label="아래로 스크롤">
+        <span class="mono-text">SCROLL</span>
+        <i data-lucide="chevrons-down"></i>
+      </a>
+    </section>
+
+    <!-- 2. Interactive Mountain Explorer -->
+    <section class="section explorer-section" id="explorer">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono-text">01 / MOUNTAIN EXPLORER</span>
+            <h2 class="section-title">대한민국 주요 명산 탐색</h2>
+            <p class="section-desc">난이도, 권역, 산행 테마를 조합해 나에게 맞는 최적의 코스를 찾아보세요.</p>
+          </div>
+          <div class="explorer-stats mono-text" id="explorer-count">
+            총 <strong>0</strong>개 명산 표시 중
+          </div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-panel glass-card">
+          <div class="filter-group">
+            <label class="filter-label" for="search-input">산 이름 검색</label>
+            <div class="search-box">
+              <i data-lucide="search"></i>
+              <input type="search" id="search-input" placeholder="예: 설악산, 한라산, 북한산..." autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">난이도</span>
+            <div class="chip-group" id="filter-difficulty" role="group" aria-label="난이도 필터">
+              <button type="button" class="chip active" data-value="all">전체</button>
+              <button type="button" class="chip" data-value="초급">초급</button>
+              <button type="button" class="chip" data-value="중급">중급</button>
+              <button type="button" class="chip" data-value="상급">상급</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label" for="filter-region">지역</label>
+            <select id="filter-region" class="select-input">
+              <option value="all">전체 지역</option>
+              <option value="수도권">수도권</option>
+              <option value="강원">강원</option>
+              <option value="충청">충청</option>
+              <option value="전라">전라</option>
+              <option value="경상">경상</option>
+              <option value="제주">제주</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">테마</span>
+            <div class="chip-group" id="filter-theme" role="group" aria-label="테마 필터">
+              <button type="button" class="chip active" data-value="all">전체</button>
+              <button type="button" class="chip" data-value="일출 명소">일출 명소</button>
+              <button type="button" class="chip" data-value="암릉 산행">암릉 산행</button>
+              <button type="button" class="chip" data-value="설산">설산</button>
+              <button type="button" class="chip" data-value="숲길 힐링">숲길 힐링</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mountain Cards Grid -->
+        <div class="mountain-grid" id="mountain-grid">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <div class="empty-state hidden" id="explorer-empty">
+          <i data-lucide="compass"></i>
+          <h3>조건에 맞는 명산을 찾지 못했습니다.</h3>
+          <p>필터 조건을 초기화하거나 다른 검색어를 입력해 보세요.</p>
+          <button type="button" class="btn btn-primary" id="reset-filters-btn">필터 초기화</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Elevation & Weather Dashboard -->
+    <section class="section dashboard-section" id="dashboard">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono-text">02 / ELEVATION &amp; SAFETY</span>
+            <h2 class="section-title">고도별 기상 시뮬레이터 &amp; 안전 가이드</h2>
+            <p class="section-desc">해발 고도가 100m 상승할 때마다 기온은 약 0.6°C 하강합니다. 산행 전 정상 체감 기상을 미리 계산해 보세요.</p>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <!-- Interactive Altitude-Temp Simulator -->
+          <div class="simulator-card glass-card">
+            <div class="card-header-row">
+              <div>
+                <h3 class="card-title">고도-기온 시뮬레이터</h3>
+                <p class="card-subtitle">기온 감률(Lapse Rate: -0.6°C / 100m) 및 풍속 체감 반영</p>
+              </div>
+              <span class="badge badge-accent mono-text">LIVE CALC</span>
+            </div>
+
+            <div class="sim-controls">
+              <div class="sim-control-item">
+                <div class="sim-label-row">
+                  <label for="sim-base-temp">들머리(기점) 기온</label>
+                  <span class="mono-value" id="sim-base-temp-val">15.0°C</span>
+                </div>
+                <input type="range" id="sim-base-temp" min="-15" max="35" step="0.5" value="15" />
+              </div>
+
+              <div class="sim-control-item">
+                <div class="sim-label-row">
+                  <label for="sim-altitude">목표 해발 고도</label>
+                  <span class="mono-value" id="sim-altitude-val">1,708 m</span>
+                </div>
+                <input type="range" id="sim-altitude" min="200" max="2000" step="10" value="1708" />
+                <div class="sim-presets" id="sim-presets">
+                  <button type="button" class="preset-btn" data-alt="836">북한산 836m</button>
+                  <button type="button" class="preset-btn" data-alt="1708">설악산 1,708m</button>
+                  <button type="button" class="preset-btn" data-alt="1947">한라산 1,947m</button>
+                </div>
+              </div>
+
+              <div class="sim-control-item">
+                <div class="sim-label-row">
+                  <label for="sim-wind">정상 예상 풍속</label>
+                  <span class="mono-value" id="sim-wind-val">6 m/s</span>
+                </div>
+                <input type="range" id="sim-wind" min="0" max="25" step="1" value="6" />
+              </div>
+            </div>
+
+            <div class="sim-result-panel" id="sim-result-panel">
+              <div class="sim-metric">
+                <span class="metric-label">예상 정상 기온</span>
+                <strong class="metric-value mono-text" id="sim-summit-temp">4.8°C</strong>
+              </div>
+              <div class="sim-metric">
+                <span class="metric-label">체감 온도 (풍속 반영)</span>
+                <strong class="metric-value mono-text accent" id="sim-windchill">1.2°C</strong>
+              </div>
+              <div class="sim-metric">
+                <span class="metric-label">기온 하강폭</span>
+                <strong class="metric-value mono-text" id="sim-drop">-10.2°C</strong>
+              </div>
+            </div>
+
+            <div class="sim-advisory" id="sim-advisory">
+              <!-- Dynamic advisory message -->
+            </div>
+          </div>
+
+          <!-- Seasonal Safety Rules & Gear Accordion -->
+          <div class="safety-card glass-card">
+            <div class="card-header-row">
+              <div>
+                <h3 class="card-title">계절별 안전 수칙 &amp; 필수 장비</h3>
+                <p class="card-subtitle">기후 조건에 따른 레이어링 및 행동 요령</p>
+              </div>
+              <i data-lucide="shield-check" class="icon-mint"></i>
+            </div>
+
+            <div class="accordion" id="safety-accordion">
+              <!-- Populated dynamically by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Gallery & Trail Log -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow mono-text">03 / TRAIL LOG &amp; GALLERY</span>
+            <h2 class="section-title">산행 기록 &amp; 알파인 갤러리</h2>
+            <p class="section-desc">능선 위에서 마주한 빛과 지형의 기록. 이미지를 클릭하면 고해상도 라이트박스로 감상할 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="bento-gallery" id="bento-gallery">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">ALPINE<span class="brand-accent">100</span></span>
+        <p>고도와 지형 데이터 기반의 모던 등산 아카이브</p>
+      </div>
+      <div class="footer-meta mono-text">
+        <span>© 2026 ALPINE 100. Built with Precision &amp; Respect for Nature.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mountain Detail Modal (with Elevation Profile SVG & Checklist) -->
+  <div class="modal-backdrop hidden" id="mountain-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-container glass-card">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="상세 창 닫기">
+        <i data-lucide="x"></i>
+      </button>
+      <div id="modal-body">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox-backdrop hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="이미지 확대 보기">
+    <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="라이트박스 닫기">
+      <i data-lucide="x"></i>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="이전 사진">
+      <i data-lucide="chevron-left"></i>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="다음 사진">
+      <i data-lucide="chevron-right"></i>
+    </button>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
