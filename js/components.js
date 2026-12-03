@@ -9,7 +9,7 @@ export function renderHeroSummary(mountains) {
       (m) => `
       <article class="hero-peak-card" data-open-mountain="${m.id}" tabindex="0" role="button" aria-label="${m.name} 상세 보기">
         <div class="hero-peak-top">
-          <span class="hero-peak-name">${m.name} · ${m.peak.split(' ')[0]}</span>
+          <span class="hero-peak-name">${m.name} · ${m.region}</span>
           <span class="hero-peak-diff">${m.difficulty}</span>
         </div>
         <div class="hero-peak-metrics">
@@ -28,7 +28,7 @@ export function renderMountainCards(mountains) {
       (m) => `
       <article class="mountain-card" data-open-mountain="${m.id}" tabindex="0" role="button" aria-label="${m.name} 코스 상세 보기">
         <div class="mountain-card-media">
-          <img src="${m.image}" alt="${m.name} ${m.peak}" loading="lazy" />
+          <img src="${m.image}" alt="${m.name}" loading="lazy" onerror="this.onerror=null;this.src='${m.fallbackImage || ''}';" />
           <div class="card-badges">
             <span class="badge badge-region">${m.region}</span>
             <span class="badge badge-diff-${m.difficulty}">${m.difficulty}</span>
@@ -37,7 +37,7 @@ export function renderMountainCards(mountains) {
         </div>
         <div class="mountain-card-body">
           <h3 class="mountain-card-title">${m.name}</h3>
-          <p class="mountain-card-peak">${m.peak} · <span class="mono-text">${m.coordinates}</span></p>
+          <p class="mountain-card-peak">${m.location || m.peak}</p>
           <div class="mountain-metrics">
             <div class="metric-item">
               <i data-lucide="clock"></i>
@@ -109,7 +109,7 @@ export function buildElevationSvg(profile) {
 
 export function renderMountainModal(mountain) {
   return `
-    <img src="${mountain.image}" alt="${mountain.name}" class="modal-hero-img" />
+    <img src="${mountain.image}" alt="${mountain.name}" class="modal-hero-img" onerror="this.onerror=null;this.src='${mountain.fallbackImage || ''}';" />
     <div class="tag-row" style="margin-bottom:0.6rem;">
       <span class="badge badge-region">${mountain.region}</span>
       <span class="badge badge-diff-${mountain.difficulty}">${mountain.difficulty}</span>
@@ -117,7 +117,13 @@ export function renderMountainModal(mountain) {
       <span class="badge badge-accent mono-text">${mountain.temp > 0 ? `+${mountain.temp}` : mountain.temp}°C</span>
     </div>
     <h2 class="modal-title" id="modal-title">${mountain.name} · ${mountain.peak}</h2>
+    <p class="modal-sub" style="margin-bottom:0.5rem; font-weight:600; color:var(--color-mint);">${mountain.location || ''}</p>
     <p class="modal-sub">${mountain.summary}</p>
+    ${
+      mountain.detailUrl
+        ? `<div style="margin-bottom:1.1rem;"><a href="${mountain.detailUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:0.5rem 1rem; font-size:0.84rem;"><span>산림청 공식 상세 원문 보기</span><i data-lucide="external-link"></i></a></div>`
+        : ''
+    }
 
     <h3 class="modal-section-title"><i data-lucide="activity"></i> 코스 고도 프로필 (Elevation Profile)</h3>
     <div class="elevation-svg-wrap">

@@ -19,6 +19,7 @@ function filterMountains(mountains, filters) {
       !q ||
       m.name.toLowerCase().includes(q) ||
       m.peak.toLowerCase().includes(q) ||
+      (m.location && m.location.toLowerCase().includes(q)) ||
       m.region.toLowerCase().includes(q);
     const matchDiff = filters.difficulty === 'all' || m.difficulty === filters.difficulty;
     const matchRegion = filters.region === 'all' || m.region === filters.region;

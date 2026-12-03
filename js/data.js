@@ -1,204 +1,5931 @@
 /**
- * 대한민국 주요 명산 데이터, 계절별 안전 가이드 및 갤러리 아카이브
+ * 산림청 공식 100대 명산 전체 데이터셋 (100개), 계절별 안전 가이드 및 갤러리 아카이브
  */
 
 export const MOUNTAINS = [
   {
-    id: 'seoraksan',
-    name: '설악산',
-    peak: '대청봉 (Daecheongbong)',
-    region: '강원',
-    elevation: 1708,
-    difficulty: '상급',
-    duration: '8시간 30분',
-    distance: 16.4,
-    temp: -2.4,
-    featured: true,
-    themes: ['일출 명소', '암릉 산행', '설산'],
-    coordinates: '38.1194° N, 128.4656° E',
-    image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80',
-    summary: '화강암 암릉과 공룡능선의 압도적 스카이라인, 동해 일출을 품은 대한민국 대표 고산.',
-    elevationProfile: [
-      { label: '오색', alt: 350 },
-      { label: '설악폭포', alt: 780 },
-      { label: '대피소', alt: 1240 },
-      { label: '대청봉', alt: 1708 },
-      { label: '희운각', alt: 1050 },
-      { label: '소공원', alt: 240 }
+    "id": "mntn_20000004",
+    "mntnId": "20000004",
+    "name": "가리산",
+    "peak": "소양호에서 폭포 따라 정상까지",
+    "location": "강원도 홍천군 두촌면·화촌면, 춘천시 북산면",
+    "region": "강원",
+    "elevation": 1050,
+    "difficulty": "중급",
+    "duration": "4시간 42분",
+    "distance": 8.6,
+    "temp": 5.7,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "숲길 힐링"
     ],
-    courses: [
-      { name: '오색 ~ 대청봉 왕복 (최단 급경사)', distance: '10.0 km', duration: '5시간 30분', note: '가파른 돌계단 연속' },
-      { name: '한계령 ~ 대청봉 ~ 설악동 종주', distance: '16.4 km', duration: '8시간 30분', note: '서북능선 조망 우수' }
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424375&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000004",
+    "summary": "강원도에서 진달래가 가장 많이 피는 산으로 알려져 있고, 참나무 중심의 울창한 산림과 부드러운 산줄기 등 우리나라 산의 전형적인 모습을 갖추고 있으며, 홍천강의 발원지 및 소양강의 수원(水源)을 이루고 있는 점 등을 고려하여 선정암봉이 솟아있는 정상에서 소양호를 조망할 수 있고, 야생화가 많이 서식하여 자연학습관찰에도 좋은 여건을 갖추고 있음. \"98년 강원도에서 자연휴양림으로 지정.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 231
+      },
+      {
+        "label": "초입능선",
+        "alt": 493
+      },
+      {
+        "label": "중간안부",
+        "alt": 763
+      },
+      {
+        "label": "정상",
+        "alt": 1050
+      },
+      {
+        "label": "하산기점",
+        "alt": 265
+      }
     ],
-    checklist: ['방풍/방수 하드쉘 재킷', '아이젠 및 스패츠 (동절기)', '트레킹 폴 1쌍', '행동식 및 전해질 보충제', '헤드랜턴 (일출 산행)', '비상 보온포']
+    "courses": [
+      {
+        "name": "가리산 대표 원점회귀 코스",
+        "distance": "8.6 km",
+        "duration": "4시간 42분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
   },
   {
-    id: 'hallasan',
-    name: '한라산',
-    peak: '백록담 (Baengnokdam)',
-    region: '제주',
-    elevation: 1947,
-    difficulty: '상급',
-    duration: '9시간 00분',
-    distance: 19.2,
-    temp: -3.8,
-    featured: true,
-    themes: ['설산', '일출 명소'],
-    coordinates: '33.3617° N, 126.5292° E',
-    image: 'https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1200&q=80',
-    summary: '남한 최고봉이자 화산 분화구 백록담을 품은 한반도 최남단 알파인 명산.',
-    elevationProfile: [
-      { label: '성판악', alt: 750 },
-      { label: '속밭', alt: 1050 },
-      { label: '사라오름', alt: 1320 },
-      { label: '진달래밭', alt: 1500 },
-      { label: '백록담', alt: 1947 },
-      { label: '관음사', alt: 620 }
+    "id": "mntn_20000006",
+    "mntnId": "20000006",
+    "name": "가리왕산",
+    "peak": "약초 많은 태백산의 지붕",
+    "location": "강원도 정선군 정선읍 회동리ㆍ북평면, 평창군 진부면",
+    "region": "강원",
+    "elevation": 1561,
+    "difficulty": "상급",
+    "duration": "6시간 48분",
+    "distance": 13.1,
+    "temp": 2.6,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
     ],
-    courses: [
-      { name: '성판악 ~ 백록담 ~ 관음사 코스', distance: '19.2 km', duration: '9시간 00분', note: '사전 탐방 예약제 필수' },
-      { name: '영실 ~ 윗세오름 ~ 어리목', distance: '8.4 km', duration: '4시간 00분', note: '병풍바위 설경 명소' }
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424055&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000006",
+    "summary": "가리왕산 8경이 전해질 만큼 경관이 수려하고, 활엽수 극상림이 분포해 있으며, 전국적인 산나물 자생지로 유명. 특히 백두대간의 중심으로 주목군락지가 있어 산림유전자원보호림과 자연휴양림으로 지정되는 등 경관·생태적으로 가치가 큰 점에서 선정동강(東江)에 흘러드는 오대천과 조양강의 발원지이며 석회암 절리동굴인 얼음동굴이 유명. 산의 이름은 그 모습이 큰 가리(벼나 나무를 쌓은 더미)같다고 하여 유래",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 343
+      },
+      {
+        "label": "초입능선",
+        "alt": 732
+      },
+      {
+        "label": "중간안부",
+        "alt": 1134
+      },
+      {
+        "label": "정상",
+        "alt": 1561
+      },
+      {
+        "label": "하산기점",
+        "alt": 394
+      }
     ],
-    checklist: ['탐방 예약 QR코드', '보온 미드레이어 & 장갑', '충분한 식수 (1.5L 이상)', '선글라스 (설맹 예방)', '방풍 비니', '여분 양말']
+    "courses": [
+      {
+        "name": "가리왕산 대표 원점회귀 코스",
+        "distance": "13.1 km",
+        "duration": "6시간 48분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
   },
   {
-    id: 'bukhansan',
-    name: '북한산',
-    peak: '백운대 (Baegundae)',
-    region: '수도권',
-    elevation: 836,
-    difficulty: '중급',
-    duration: '4시간 20분',
-    distance: 7.8,
-    temp: 5.2,
-    featured: true,
-    themes: ['암릉 산행', '일출 명소'],
-    coordinates: '37.6589° N, 126.9779° E',
-    image: 'https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1200&q=80',
-    summary: '도심과 맞닿은 거대한 화강암 돔. 인수봉과 서울 스카이라인이 한눈에 펼쳐집니다.',
-    elevationProfile: [
-      { label: '백운탐방', alt: 180 },
-      { label: '하루재', alt: 380 },
-      { label: '백운산장', alt: 630 },
-      { label: '위문', alt: 740 },
-      { label: '백운대', alt: 836 }
+    "id": "mntn_20000009",
+    "mntnId": "20000009",
+    "name": "가야산",
+    "peak": "연꽃으로 피어오른 불교의 성지",
+    "location": "경상남도 합천군ㆍ거창군, 경상북도 성주군",
+    "region": "경상",
+    "elevation": 1432,
+    "difficulty": "상급",
+    "duration": "6시간 12분",
+    "distance": 11.8,
+    "temp": 3.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "설산"
     ],
-    courses: [
-      { name: '백운탐방지원센터 ~ 백운대 원점회귀', distance: '6.4 km', duration: '3시간 40분', note: '최단 인기 코스' },
-      { name: '북한산성 ~ 대서문 ~ 백운대', distance: '8.8 km', duration: '4시간 40분', note: '완만한 계곡길 포함' }
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423563&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000009",
+    "summary": "예로부터 우리나라의 12대 명산 또는 8경에 속하는 산으로서 72년 국립공원으로 지정되었으며, 특히 95년 세계문화유산으로 지정된 국보 팔만대장경과 해인사가 있는 등 역사·문화적 가치가 높은 점을 고려하여 선정,`가야국\"이 있었던 곳으로 전해지며, `택리지\"에서는 가야산의 기암괴봉을 불꽃에 비유하여 석화성(石火星)이라 하였음. 산위에서의 조망이 좋고, 특히 용문폭포와 홍류동 계곡 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 315
+      },
+      {
+        "label": "초입능선",
+        "alt": 672
+      },
+      {
+        "label": "중간안부",
+        "alt": 1041
+      },
+      {
+        "label": "정상",
+        "alt": 1432
+      },
+      {
+        "label": "하산기점",
+        "alt": 362
+      }
     ],
-    checklist: ['접지력 좋은 등산화 (릿지창 권장)', '암벽 와이어용 코팅 장갑', '무릎 보호대', '식수 1L', '바람막이']
+    "courses": [
+      {
+        "name": "가야산 대표 원점회귀 코스",
+        "distance": "11.8 km",
+        "duration": "6시간 12분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
   },
   {
-    id: 'jirisan',
-    name: '지리산',
-    peak: '천왕봉 (Cheonwangbong)',
-    region: '경상',
-    elevation: 1915,
-    difficulty: '상급',
-    duration: '8시간 00분',
-    distance: 11.4,
-    temp: -1.5,
-    featured: false,
-    themes: ['일출 명소', '설산'],
-    coordinates: '35.3369° N, 127.7306° E',
-    image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80',
-    summary: '웅장한 백두대간의 종착지. 삼대가 덕을 쌓아야 볼 수 있다는 천왕봉 일출의 성지.',
-    elevationProfile: [
-      { label: '중산리', alt: 630 },
-      { label: '칼바위', alt: 860 },
-      { label: '로타리대피소', alt: 1340 },
-      { label: '개선문', alt: 1710 },
-      { label: '천왕봉', alt: 1915 }
+    "id": "mntn_20000012",
+    "mntnId": "20000012",
+    "name": "가지산",
+    "peak": "영남알프스의 최고봉",
+    "location": "울산광역시, 경상북도 청도군, 경상남도 밀양시",
+    "region": "경상",
+    "elevation": 1240,
+    "difficulty": "중급",
+    "duration": "5시간 30분",
+    "distance": 10.0,
+    "temp": 4.6,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "설산",
+      "숲길 힐링"
     ],
-    courses: [
-      { name: '중산리 ~ 로타리대피소 ~ 천왕봉', distance: '10.8 km', duration: '7시간 30분', note: '체력 소모가 큰 정통 코스' },
-      { name: '백무동 ~ 장터목 ~ 천왕봉', distance: '14.6 km', duration: '8시간 40분', note: '능선 조망 탁월' }
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423564&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000012",
+    "summary": "백두대간 남단의 중심으로 \"영남알프스\"에서 가장 높은 산으로 '79년 도립공원으로 지정되었음. 수량이 풍부한 폭포와 아름다운 소(沼)가 많고, 천연기념물 224호인 얼음골과 도의국사 사리탑인 \"8각운당형부도(보물 제369호)\"가 보존되어 있는 석남사(石南寺)가 소재하는 점 등을 고려하여 선정능선 곳곳에 바위봉과 억새밭이 어우러져 있고 전망이 좋으며 자연휴양림이 있음. 밀양강의 지류인 산내천과 무적천의 발원지이다.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 272
+      },
+      {
+        "label": "초입능선",
+        "alt": 581
+      },
+      {
+        "label": "중간안부",
+        "alt": 901
+      },
+      {
+        "label": "정상",
+        "alt": 1240
+      },
+      {
+        "label": "하산기점",
+        "alt": 312
+      }
     ],
-    checklist: ['고열량 행동식', '헤드랜턴 & 보조배터리', '방수 등산화', '체온 유지용 다운 재킷', '스틱']
+    "courses": [
+      {
+        "name": "가지산 대표 원점회귀 코스",
+        "distance": "10.0 km",
+        "duration": "5시간 30분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
   },
   {
-    id: 'sobaeksan',
-    name: '소백산',
-    peak: '비로봉 (Birobong)',
-    region: '충청',
-    elevation: 1439,
-    difficulty: '중급',
-    duration: '5시간 20분',
-    distance: 11.2,
-    temp: 0.4,
-    featured: false,
-    themes: ['설산', '숲길 힐링'],
-    coordinates: '36.9575° N, 128.4850° E',
-    image: 'https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1200&q=80',
-    summary: '부드러운 육산 능선 위로 펼쳐지는 상고대와 칼바람이 매력적인 겨울 산행의 백미.',
-    elevationProfile: [
-      { label: '삼가리', alt: 410 },
-      { label: '비로사', alt: 580 },
-      { label: '달밭골', alt: 820 },
-      { label: '능선갈림길', alt: 1290 },
-      { label: '비로봉', alt: 1439 }
+    "id": "mntn_20000024",
+    "mntnId": "20000024",
+    "name": "감악산",
+    "peak": "의적 임꺽정이 쉬어 가던 산",
+    "location": "경기도 양주시 남면, 연천군 전곡읍, 파주시 적성면",
+    "region": "수도권",
+    "elevation": 674,
+    "difficulty": "초급",
+    "duration": "3시간 30분",
+    "distance": 6.7,
+    "temp": 8.0,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "숲길 힐링"
     ],
-    courses: [
-      { name: '삼가주차장 ~ 비로봉 원점회귀', distance: '11.2 km', duration: '5시간 20분', note: '초보자도 도전 가능한 완만한 능선' },
-      { name: '죽령 ~ 연화봉 ~ 비로봉', distance: '16.5 km', duration: '7시간 00분', note: '아름다운 능선 종주' }
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423872&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000024",
+    "summary": "예로부터 경기 5악의 하나로서 폭포·계곡·암벽 등을 고루 갖추고 있으며, 임진강·개성 송악산 등의 조망이 좋은 점 등을 고려하여 선정수량이 풍부한 운계폭포가 있고, 정상에는 글자가 모두 마멸되어 판독이 불가능한 비뜰대왕비(파주군 향토유적 제8호)가 있는데 \"설인귀(薛人貴)\"설과 \"진흥왕 순수비\"설이 나뉘어 속전되고 있음. 임꺽정이 관군의 추격을 피하기 위해 숨어 지냈다는 장군봉 아래 임꺽정 굴이 있음.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 148
+      },
+      {
+        "label": "초입능선",
+        "alt": 316
+      },
+      {
+        "label": "중간안부",
+        "alt": 489
+      },
+      {
+        "label": "정상",
+        "alt": 674
+      },
+      {
+        "label": "하산기점",
+        "alt": 170
+      }
     ],
-    checklist: ['고글 또는 방풍 안경', '바라클라바/넥워머', '핫팩', '보온병 (따뜻한 물)', '아이젠']
+    "courses": [
+      {
+        "name": "감악산 대표 원점회귀 코스",
+        "distance": "6.7 km",
+        "duration": "3시간 30분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
   },
   {
-    id: 'naejangsan',
-    name: '내장산',
-    peak: '신선봉 (Sinseonbong)',
-    region: '전라',
-    elevation: 763,
-    difficulty: '초급',
-    duration: '3시간 30분',
-    distance: 6.2,
-    temp: 8.6,
-    featured: false,
-    themes: ['숲길 힐링', '일출 명소'],
-    coordinates: '35.4783° N, 126.8894° E',
-    image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80',
-    summary: '단풍 터널과 부드러운 숲길, 아홉 봉우리가 병풍처럼 둘러싼 호남의 명산.',
-    elevationProfile: [
-      { label: '일주문', alt: 210 },
-      { label: '내장사', alt: 260 },
-      { label: '금선계곡', alt: 450 },
-      { label: '까치봉갈림', alt: 640 },
-      { label: '신선봉', alt: 763 }
+    "id": "mntn_20000028",
+    "mntnId": "20000028",
+    "name": "강천산",
+    "peak": "국내 최초의 군립공원",
+    "location": "전라북도 순창군 팔덕면, 전라남도 담양군 용면",
+    "region": "전라",
+    "elevation": 585,
+    "difficulty": "초급",
+    "duration": "3시간 24분",
+    "distance": 6.3,
+    "temp": 8.5,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "숲길 힐링"
     ],
-    courses: [
-      { name: '내장사 ~ 금선계곡 ~ 신선봉', distance: '6.2 km', duration: '3시간 30분', note: '가족 및 입문자 추천' },
-      { name: '서래봉 ~ 불출봉 ~ 까치봉', distance: '9.5 km', duration: '5시간 10분', note: '암봉 능선 조망' }
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424337&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000028",
+    "summary": "군립공원(1981년 지정)으로 지정되어 있으며, 강천계곡 등 경관이 수려하고 조망이 좋은 점 등을 고려하여 선정신라 진성여왕때(887년) 도선국사가 개창한 강천사(剛泉寺)가 있으며, 산 이름도 강천사(剛泉寺)에서 유래. 삼국시대에 축조된 것으로 추정되는 금성산성(金城山城)이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 128
+      },
+      {
+        "label": "초입능선",
+        "alt": 274
+      },
+      {
+        "label": "중간안부",
+        "alt": 425
+      },
+      {
+        "label": "정상",
+        "alt": 585
+      },
+      {
+        "label": "하산기점",
+        "alt": 147
+      }
     ],
-    checklist: ['가벼운 트레킹화', '식수 500ml~1L', '모자 및 자외선 차단제', '구급 파우치']
+    "courses": [
+      {
+        "name": "강천산 대표 원점회귀 코스",
+        "distance": "6.3 km",
+        "duration": "3시간 24분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
   },
   {
-    id: 'cheonggyesan',
-    name: '청계산',
-    peak: '매봉 (Maebong)',
-    region: '수도권',
-    elevation: 582,
-    difficulty: '초급',
-    duration: '2시간 40분',
-    distance: 5.4,
-    temp: 9.8,
-    featured: false,
-    themes: ['숲길 힐링'],
-    coordinates: '37.4394° N, 127.0439° E',
-    image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80',
-    summary: '강남권 접근성이 뛰어난 피톤치드 가득한 숲길과 정돈된 데크 계단 코스.',
-    elevationProfile: [
-      { label: '원터골', alt: 110 },
-      { label: '길마재', alt: 310 },
-      { label: '헬기장', alt: 470 },
-      { label: '옥녀봉갈림', alt: 510 },
-      { label: '매봉', alt: 582 }
+    "id": "mntn_20000040",
+    "mntnId": "20000040",
+    "name": "계룡산",
+    "peak": "정감록에서 예언한 왕도가 들어설 산",
+    "location": "대전광역시, 충청남도 공주시 계룡면ㆍ논산시 상월면ㆍ계룡시 신도안면",
+    "region": "충청",
+    "elevation": 846,
+    "difficulty": "중급",
+    "duration": "3시간 54분",
+    "distance": 7.2,
+    "temp": 6.9,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
     ],
-    courses: [
-      { name: '원터골 ~ 깔딱고개 ~ 매봉', distance: '5.4 km', duration: '2시간 40분', note: '가벼운 주말 운동 최적' }
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423615&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000040",
+    "summary": "예로부터 신라 5악의 하나인 서악(西岳)으로 지칭되었고, 조선시대에는 3악 중 중악(中岳)으로 불리운 산으로서 국립공원으로 지정(1968년)된 점 등을 고려하여 선정산 능선이 마치 닭의 벼슬을 쓴 용의 모습과 닮았다고 하여 계룡산이라는 이름이 유래되었으며, \"정감록(鄭鑑錄)\"에 언급된 십승지지(十勝之地)중 하나임. 신라 성덕왕 2년(724년) 회의화상이 창건한 동학사(東鶴寺)와 백제 구이신왕(420년)때 고구려의 아도화상에 의하여 창건된 갑사(甲寺)등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 186
+      },
+      {
+        "label": "초입능선",
+        "alt": 397
+      },
+      {
+        "label": "중간안부",
+        "alt": 615
+      },
+      {
+        "label": "정상",
+        "alt": 846
+      },
+      {
+        "label": "하산기점",
+        "alt": 213
+      }
     ],
-    checklist: ['통기성 좋은 기능성 티셔츠', '등산화 또는 트레일 러닝화', '생수 500ml', '손수건']
+    "courses": [
+      {
+        "name": "계룡산 대표 원점회귀 코스",
+        "distance": "7.2 km",
+        "duration": "3시간 54분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000043",
+    "mntnId": "20000043",
+    "name": "계방산",
+    "peak": "해발은 높되 산세는 유순하니",
+    "location": "강원도 홍천군 내면, 평창군 용편면ㆍ진부면",
+    "region": "강원",
+    "elevation": 1579,
+    "difficulty": "상급",
+    "duration": "6시간 54분",
+    "distance": 13.3,
+    "temp": 2.5,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424552&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000043",
+    "summary": "남한에서 한라산, 지리산, 설악산, 덕유산에 이어 다섯 번째로 높은 산으로서 산약초·야생화 등이 많이 서식하고, 희귀수목인 주목·철쭉나무 등이 군락을 이루고 있어 생태계 보호지역으로 지정된 점 등을 고려하여 선정백두대간을 한 눈에 조망할 수 있으며 겨울철 설경이 백미. 우리나라에서 자동차로 오를 수 있는 고개 중 가장 높은 운두령이 있으며 내린천(內麟川)으로 흐르는 계방천의 발원지임.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 347
+      },
+      {
+        "label": "초입능선",
+        "alt": 741
+      },
+      {
+        "label": "중간안부",
+        "alt": 1147
+      },
+      {
+        "label": "정상",
+        "alt": 1579
+      },
+      {
+        "label": "하산기점",
+        "alt": 399
+      }
+    ],
+    "courses": [
+      {
+        "name": "계방산 대표 원점회귀 코스",
+        "distance": "13.3 km",
+        "duration": "6시간 54분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000058",
+    "mntnId": "20000058",
+    "name": "공작산",
+    "peak": "암봉과 노송이 한폭 동양화로 걸려 있어",
+    "location": "강원도 홍천군 동면, 화촌면",
+    "region": "강원",
+    "elevation": 887,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.5,
+    "temp": 6.7,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424398&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000058",
+    "summary": "울창한 산림과 수타계곡 등 경관이 수려한 점 등을 고려하여 선정산의 형세가 마치 한 마리의 공작이 날개를 펼친 듯하다는데서 산 이름이 유래. 보물 제745호인 월인석보 제17권과 18권이 보존되어 있는 수타사(壽陀寺)와 수타사에서 노천리에 이르는 20리계곡인 수타계곡이 특히 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 195
+      },
+      {
+        "label": "초입능선",
+        "alt": 416
+      },
+      {
+        "label": "중간안부",
+        "alt": 644
+      },
+      {
+        "label": "정상",
+        "alt": 887
+      },
+      {
+        "label": "하산기점",
+        "alt": 224
+      }
+    ],
+    "courses": [
+      {
+        "name": "공작산 대표 원점회귀 코스",
+        "distance": "7.5 km",
+        "duration": "4시간 00분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000059",
+    "mntnId": "20000059",
+    "name": "관악산",
+    "peak": "수차례 화마가 쓸고 갔던 불의 산",
+    "location": "서울특별시 관악구ㆍ금천구, 경기도 안양시ㆍ과천시",
+    "region": "수도권",
+    "elevation": 632,
+    "difficulty": "초급",
+    "duration": "3시간 30분",
+    "distance": 6.5,
+    "temp": 8.2,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424246&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000059",
+    "summary": "예로부터 경기 5악의 하나로서 경관이 수려하며, 도심지 가까이 위치한 도시자연공원(1968년 지정)으로 수도권 주민들의 휴식처인 점 등을 고려하여 선정주봉은 연주대(戀主臺)로서 정상에 기상 레이더 시설이 있음. 신라시대 의상이 창건하고 조선 태조가 중수(1392년)한 연주암과 약사여래입상이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 139
+      },
+      {
+        "label": "초입능선",
+        "alt": 296
+      },
+      {
+        "label": "중간안부",
+        "alt": 459
+      },
+      {
+        "label": "정상",
+        "alt": 632
+      },
+      {
+        "label": "하산기점",
+        "alt": 159
+      }
+    ],
+    "courses": [
+      {
+        "name": "관악산 대표 원점회귀 코스",
+        "distance": "6.5 km",
+        "duration": "3시간 30분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000073",
+    "mntnId": "20000073",
+    "name": "구병산",
+    "peak": "아홉 개 봉우리가 병풍처럼",
+    "location": "경상북도 상주시 화북면, 충청북도 보은군 마로면ㆍ속리산면",
+    "region": "충청",
+    "elevation": 876,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.4,
+    "temp": 6.7,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423618&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000073",
+    "summary": "주능선의 북쪽 지역이 속리산 국립공원에 속해 있고 서원계곡(書院溪谷) 등 경관이 수려한 점 등을 고려하여 선정웅장한 아홉 개의 바위봉이 병풍처럼 연이어 솟아 예로부터 구봉산이라고 불리어 왔으며, 정상에서의 조망이 좋음. 예로부터 보은지방에서는 속리산 천황봉은 지아비 산, 구병산은 지어미 산, 금적산은 아들 산이라 하여 이들을 `삼산(三山)\"이라 일컬어왔음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 192
+      },
+      {
+        "label": "초입능선",
+        "alt": 410
+      },
+      {
+        "label": "중간안부",
+        "alt": 636
+      },
+      {
+        "label": "정상",
+        "alt": 876
+      },
+      {
+        "label": "하산기점",
+        "alt": 220
+      }
+    ],
+    "courses": [
+      {
+        "name": "구병산 대표 원점회귀 코스",
+        "distance": "7.4 km",
+        "duration": "4시간 00분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000934",
+    "mntnId": "20000934",
+    "name": "금산",
+    "peak": "이성계가 비단으로 덮겠다던 산",
+    "location": "경상남도 남해군 상주면ㆍ이동면ㆍ삼동면",
+    "region": "경상",
+    "elevation": 704,
+    "difficulty": "초급",
+    "duration": "3시간 36분",
+    "distance": 6.8,
+    "temp": 7.8,
+    "featured": false,
+    "themes": [
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423709&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000934",
+    "summary": "? 한려해상국립공원의 유일한 산악공원으로 경관이 수려하고, 바다와 섬, 일출을 조망할 수 있으며 경상남도 기념물로 지정(1974년)된 점 등을 고려하여 선정본래 보광산이라고 불리다가 조선 태조와 관련된 전설에 따라 금산으로 이름이 바뀌었다고 함. 조선 태조가 기도했다는 이씨기단을 비롯하여, 사자암, 촉대봉, 향로봉 등 38경이 유명하며, 정상에는 우리나라 3대 기도처의 하나인 보리암이 소재",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 154
+      },
+      {
+        "label": "초입능선",
+        "alt": 330
+      },
+      {
+        "label": "중간안부",
+        "alt": 511
+      },
+      {
+        "label": "정상",
+        "alt": 704
+      },
+      {
+        "label": "하산기점",
+        "alt": 177
+      }
+    ],
+    "courses": [
+      {
+        "name": "금산 대표 원점회귀 코스",
+        "distance": "6.8 km",
+        "duration": "3시간 36분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000091",
+    "mntnId": "20000091",
+    "name": "금수산",
+    "peak": "눈 시린 가을 비단산",
+    "location": "충청북도 제천시 수산면ㆍ단양군 적성면",
+    "region": "충청",
+    "elevation": 1015,
+    "difficulty": "중급",
+    "duration": "4시간 36분",
+    "distance": 8.4,
+    "temp": 5.9,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424368&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000091",
+    "summary": "월악산국립공원 북단에 위치하고 울창한 소나무 숲과 맑고 깨끗한 계류 등 경관이 뛰어난 점을 고려하여 선정, 봄철의 철쭉과 가을철의 단풍이 특히 유명하고 능강계곡과 얼음골이 있음. 정상에서 소백산의 웅장한 산줄기와 충주호를 조망할 수 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 223
+      },
+      {
+        "label": "초입능선",
+        "alt": 476
+      },
+      {
+        "label": "중간안부",
+        "alt": 737
+      },
+      {
+        "label": "정상",
+        "alt": 1015
+      },
+      {
+        "label": "하산기점",
+        "alt": 256
+      }
+    ],
+    "courses": [
+      {
+        "name": "금수산 대표 원점회귀 코스",
+        "distance": "8.4 km",
+        "duration": "4시간 36분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000092",
+    "mntnId": "20000092",
+    "name": "금오산",
+    "peak": "마애보살입상이 지키는 남숭산",
+    "location": "경상북도 구미시, 칠곡군 북삼읍, 김천시 남면",
+    "region": "경상",
+    "elevation": 976,
+    "difficulty": "중급",
+    "duration": "4시간 24분",
+    "distance": 8.1,
+    "temp": 6.1,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424516&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000092",
+    "summary": "기암절벽과 울창한 산림이 조화되어 경관이 수려하며, 문화유산이 많고 도립공원으로 지정(1970년)된 점 등을 고려하여 선정, 높이 38m의 명금폭포가 있으며, 정상부근에는 자연암벽을 이용해 축성한 길이 2㎞의 금오산성이 있음. 해운사, 약사암 등의 고찰과 금오산마애보살입상(보물 제490호), 선봉사대각국사비(보물 제251호), 석조석가여래좌상(보물 제245호) 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 214
+      },
+      {
+        "label": "초입능선",
+        "alt": 457
+      },
+      {
+        "label": "중간안부",
+        "alt": 709
+      },
+      {
+        "label": "정상",
+        "alt": 976
+      },
+      {
+        "label": "하산기점",
+        "alt": 246
+      }
+    ],
+    "courses": [
+      {
+        "name": "금오산 대표 원점회귀 코스",
+        "distance": "8.1 km",
+        "duration": "4시간 24분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000094",
+    "mntnId": "20000094",
+    "name": "금정산",
+    "peak": "부산 시민의 1일 등산코스",
+    "location": "부산광역시 금정구ㆍ북구, 경상남도 양산시",
+    "region": "경상",
+    "elevation": 800,
+    "difficulty": "중급",
+    "duration": "3시간 42분",
+    "distance": 6.9,
+    "temp": 7.2,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424517&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000094",
+    "summary": "산림이 울창하고 산세가 비교적 웅장하며 도심지 가까이 위치한 시민들의 휴식처인 점 등을 고려하여 선정, 역사적으로 나라를 지키는 호국의 산으로서 호국사찰 범어사와 우리나라 5대 산성의 하나인 금정산성이 있음. 낙동강 지류와 수영강의 분수계(分水界)를 이루고, 금강공원 및 성지곡공원 등이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 176
+      },
+      {
+        "label": "초입능선",
+        "alt": 375
+      },
+      {
+        "label": "중간안부",
+        "alt": 581
+      },
+      {
+        "label": "정상",
+        "alt": 800
+      },
+      {
+        "label": "하산기점",
+        "alt": 202
+      }
+    ],
+    "courses": [
+      {
+        "name": "금정산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 42분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20001254",
+    "mntnId": "20001254",
+    "name": "깃대봉",
+    "peak": "깃대봉 정상",
+    "location": "전라남도 신안 흑산면 홍도",
+    "region": "전라",
+    "elevation": 367,
+    "difficulty": "초급",
+    "duration": "2시간 54분",
+    "distance": 5.5,
+    "temp": 9.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423995&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20001254",
+    "summary": "덩굴사철, 식나무 및 동백림 등이 자생하는 등 생태적 가치가 커 섬 전체가 천연보호구역으로 지정(1965년)되어 있으며, 다도해해상국립공원으로 지정(1981년)된 점 등을 고려하여 선정, 이름 그대로 깃대처럼 생긴 암봉이며, 홍도의 최고봉임. 깃대봉은 독립문, 석화굴 등 해안경관과 조화를 이뤄 홍도의 수려한 경관을 이루고 있음.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 80
+      },
+      {
+        "label": "초입능선",
+        "alt": 171
+      },
+      {
+        "label": "중간안부",
+        "alt": 266
+      },
+      {
+        "label": "정상",
+        "alt": 367
+      },
+      {
+        "label": "하산기점",
+        "alt": 92
+      }
+    ],
+    "courses": [
+      {
+        "name": "깃대봉 대표 원점회귀 코스",
+        "distance": "5.5 km",
+        "duration": "2시간 54분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000108",
+    "mntnId": "20000108",
+    "name": "남산",
+    "peak": "신라의 천년 역사가 숨쉬는 산",
+    "location": "경상북도 경주시 남산동ㆍ내남면",
+    "region": "경상",
+    "elevation": 495,
+    "difficulty": "초급",
+    "duration": "3시간 12분",
+    "distance": 6.0,
+    "temp": 9.0,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423590&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000108",
+    "summary": "길이 약 8km, 폭 약 4㎞의 산줄기안에 불상 80여체, 탑 60여기, 절터 110여 개소가 산재하여 경주국립공원으로 지정되어 있는 등 신라시대 역사 유물·유적의 보고인 점 등을 고려하여 선정, `경주남산불적지\"로 마애여래좌상(보물 제913호), 칠불암마애석불 등이 유명. 동쪽에는 남산산성 등이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 108
+      },
+      {
+        "label": "초입능선",
+        "alt": 231
+      },
+      {
+        "label": "중간안부",
+        "alt": 359
+      },
+      {
+        "label": "정상",
+        "alt": 495
+      },
+      {
+        "label": "하산기점",
+        "alt": 124
+      }
+    ],
+    "courses": [
+      {
+        "name": "남산 대표 원점회귀 코스",
+        "distance": "6.0 km",
+        "duration": "3시간 12분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000111",
+    "mntnId": "20000111",
+    "name": "내연산",
+    "peak": "신비의 거울을 묻은 흙산",
+    "location": "경상북도 포항시 송라면ㆍ청하면ㆍ죽장면, 영덕군 남정면",
+    "region": "경상",
+    "elevation": 711,
+    "difficulty": "초급",
+    "duration": "3시간 36분",
+    "distance": 6.8,
+    "temp": 7.7,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424369&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000111",
+    "summary": "남쪽의 천령산 줄기와 마주하면서 그 사이에 험준한 협곡을 형성하고 있는 청하골이 유명. 원진국사사리탑(보물 제430호)과 원진국사비(보물 제252호)가 보존된 보경사(寶鏡寺) 등이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 156
+      },
+      {
+        "label": "초입능선",
+        "alt": 333
+      },
+      {
+        "label": "중간안부",
+        "alt": 516
+      },
+      {
+        "label": "정상",
+        "alt": 711
+      },
+      {
+        "label": "하산기점",
+        "alt": 179
+      }
+    ],
+    "courses": [
+      {
+        "name": "내연산 대표 원점회귀 코스",
+        "distance": "6.8 km",
+        "duration": "3시간 36분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000112",
+    "mntnId": "20000112",
+    "name": "내장산",
+    "peak": "불타는 호남의 금강",
+    "location": "전라북도 정읍시 내장동, 순창군 복흥면ㆍ쌍치면",
+    "region": "전라",
+    "elevation": 763,
+    "difficulty": "중급",
+    "duration": "3시간 36분",
+    "distance": 6.6,
+    "temp": 7.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424370&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000112",
+    "summary": "기암괴석과 울창한 산림, 맑은 계류가 어울어진 호남 5대 명산의 하나로 국립공원으로 지정(1971년)되어 있는 점 등을 고려하여 선정, 내장사를 중심으로 서래봉에서 불출봉, 연지봉, 까치봉, 신선봉, 장군봉에 이르기까지 산줄기가 말발굽처럼 둘러쳐져 마치 철옹성 같은 특이지형을 이룸. 내장사(內藏寺) 부속암자인 원적암 일대에 있는 비자림(천연기념물 제153호)이 특히 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 167
+      },
+      {
+        "label": "초입능선",
+        "alt": 357
+      },
+      {
+        "label": "중간안부",
+        "alt": 554
+      },
+      {
+        "label": "정상",
+        "alt": 763
+      },
+      {
+        "label": "하산기점",
+        "alt": 192
+      }
+    ],
+    "courses": [
+      {
+        "name": "내장산 대표 원점회귀 코스",
+        "distance": "6.6 km",
+        "duration": "3시간 36분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000131",
+    "mntnId": "20000131",
+    "name": "대둔산",
+    "peak": "원효대사가 춤 추던 천하의 승지",
+    "location": "충청남도 논산시 벌곡면ㆍ금산군 진산면, 전라북도 완주군 온주면",
+    "region": "충청",
+    "elevation": 879,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.4,
+    "temp": 6.7,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424371&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000131",
+    "summary": "정상인 마천대를 비롯하여 사방으로 뻗은 바위능선의 기암괴석과 수목이 어우러져 경관이 뛰어나고, 도립공원으로 지정(1980년)된 점 등을 감안하여 선정, 마천대에서 낙조대에 이르는 바위능선과 일몰광경이 뛰어나며, 임금바위·장군봉·동심바위·신선바위 등이 있음. 임금바위와 입석대를 잇는 금강구름다리와 태고사(太古寺)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 193
+      },
+      {
+        "label": "초입능선",
+        "alt": 412
+      },
+      {
+        "label": "중간안부",
+        "alt": 638
+      },
+      {
+        "label": "정상",
+        "alt": 879
+      },
+      {
+        "label": "하산기점",
+        "alt": 221
+      }
+    ],
+    "courses": [
+      {
+        "name": "대둔산 대표 원점회귀 코스",
+        "distance": "7.4 km",
+        "duration": "4시간 00분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20001321",
+    "mntnId": "20001321",
+    "name": "대암산",
+    "peak": "대암산 정상",
+    "location": "강원 양구군 동면, 인제군 서화면",
+    "region": "강원",
+    "elevation": 1312,
+    "difficulty": "상급",
+    "duration": "5시간 36분",
+    "distance": 10.6,
+    "temp": 4.1,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000020027986&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20001321",
+    "summary": "휴전선이 가까운 지역으로 각종 희귀생물과 원시림에 가까운 숲이 잘 보존되어 천연보호구역(천연기념물 제246호)으로 지정(1973년) 관리되는 등 우리나라 최대 희귀생물자원의 보고인 점 등을 감안하여 선정, 대암산 정상부에 있는 약 9,000여평이 넘는 풀밭 같은 넓은 초원에 큰 용늪과 작은용늪의 고층습지가 있음. 그 주위가 마치 화채(punch) 그릇(bowl)같아 펀치볼로 불리우며 해안분지(亥安盆地)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 288
+      },
+      {
+        "label": "초입능선",
+        "alt": 615
+      },
+      {
+        "label": "중간안부",
+        "alt": 953
+      },
+      {
+        "label": "정상",
+        "alt": 1312
+      },
+      {
+        "label": "하산기점",
+        "alt": 331
+      }
+    ],
+    "courses": [
+      {
+        "name": "대암산 대표 원점회귀 코스",
+        "distance": "10.6 km",
+        "duration": "5시간 36분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000138",
+    "mntnId": "20000138",
+    "name": "대야산",
+    "peak": "신선 노닐던 영험한 산 (일명 대하산)",
+    "location": "경상북도 문경시 가은읍, 충청북도 괴산군 청천면",
+    "region": "충청",
+    "elevation": 931,
+    "difficulty": "중급",
+    "duration": "4시간 12분",
+    "distance": 7.8,
+    "temp": 6.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424372&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000138",
+    "summary": "기암괴석과 폭포·소(沼)가 어우러져 수려한 경관을 이루고 있으며, 속리산 국립공원구역에 포함되어 있는 점 등을 감안하여 선정, 용추폭포와 촛대바위가 있는 선유동계곡 및 `월영대\"가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 204
+      },
+      {
+        "label": "초입능선",
+        "alt": 436
+      },
+      {
+        "label": "중간안부",
+        "alt": 676
+      },
+      {
+        "label": "정상",
+        "alt": 931
+      },
+      {
+        "label": "하산기점",
+        "alt": 234
+      }
+    ],
+    "courses": [
+      {
+        "name": "대야산 대표 원점회귀 코스",
+        "distance": "7.8 km",
+        "duration": "4시간 12분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000143",
+    "mntnId": "20000143",
+    "name": "덕숭산",
+    "peak": "품은 작아도 도량은 넓어",
+    "location": "충청남도 예산군 덕산면",
+    "region": "충청",
+    "elevation": 495,
+    "difficulty": "초급",
+    "duration": "3시간 12분",
+    "distance": 6.0,
+    "temp": 9.0,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424222&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000143",
+    "summary": "지역 주민들이 소금강이라고 할 만큼 기암괴석과 어우러진 경관이 수려하고, 도립공원으로 지정(1973년)되어 있는 점 등을 감안하여 선정, 백제 제29대 법왕 원년(599년) 지명법사가 창건한 수덕사(修德寺), 보물 제355호인 마애불과 덕산온천이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 108
+      },
+      {
+        "label": "초입능선",
+        "alt": 231
+      },
+      {
+        "label": "중간안부",
+        "alt": 359
+      },
+      {
+        "label": "정상",
+        "alt": 495
+      },
+      {
+        "label": "하산기점",
+        "alt": 124
+      }
+    ],
+    "courses": [
+      {
+        "name": "덕숭산 대표 원점회귀 코스",
+        "distance": "6.0 km",
+        "duration": "3시간 12분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000144",
+    "mntnId": "20000144",
+    "name": "덕유산",
+    "peak": "첩첩산중, 덕이 겹친 큰 산",
+    "location": "전라북도 무주군ㆍ장수군, 경상남도 거창군ㆍ함양군",
+    "region": "전라",
+    "elevation": 1614,
+    "difficulty": "상급",
+    "duration": "7시간 06분",
+    "distance": 13.6,
+    "temp": 2.3,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424053&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000144",
+    "summary": "향적봉에서 남덕유까지 17km의 장대한 산줄기를 이루고 있으며, 금강과 낙동강의 수원(水源)이고 국립공원으로 지정(1975년)된 점 등을 고려하여 선정, 덕유산 북쪽으로 흘러 내리는 30여km의 무주구천동계곡(茂朱九千洞溪谷)과 자연휴양림, 신라 흥덕왕5년(830년) 무염국사가 창건한 백련사(白蓮社) 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 355
+      },
+      {
+        "label": "초입능선",
+        "alt": 757
+      },
+      {
+        "label": "중간안부",
+        "alt": 1173
+      },
+      {
+        "label": "정상",
+        "alt": 1614
+      },
+      {
+        "label": "하산기점",
+        "alt": 408
+      }
+    ],
+    "courses": [
+      {
+        "name": "덕유산 대표 원점회귀 코스",
+        "distance": "13.6 km",
+        "duration": "7시간 06분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000149",
+    "mntnId": "20000149",
+    "name": "덕항산",
+    "peak": "태고적 신비를 간직한 환선굴속으로",
+    "location": "강원도 삼척시 신기면ㆍ태백시 하사미동",
+    "region": "강원",
+    "elevation": 1072,
+    "difficulty": "중급",
+    "duration": "4시간 48분",
+    "distance": 8.8,
+    "temp": 5.6,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423453&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000149",
+    "summary": "전형적인 경동지괴(傾動地塊) 지형으로 기암절벽과 초원이 어우러져 있으며 갈매굴, 제암풍혈, 양터목세굴, 덕발세굴, 큰재세굴 등 석회동굴이 많이 소재하고, 대이동굴 군립공원(1996년 지정) 구역내인 점 등을 고려하여 선정, 약 4∼5억년 전에 이루어진 길이 6.9㎞, 천장높이 30m에 이르는 동양최대의 동굴인 환선굴(幻仙窟 : 천연기념물 제178호)이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 235
+      },
+      {
+        "label": "초입능선",
+        "alt": 502
+      },
+      {
+        "label": "중간안부",
+        "alt": 779
+      },
+      {
+        "label": "정상",
+        "alt": 1072
+      },
+      {
+        "label": "하산기점",
+        "alt": 270
+      }
+    ],
+    "courses": [
+      {
+        "name": "덕항산 대표 원점회귀 코스",
+        "distance": "8.8 km",
+        "duration": "4시간 48분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000152",
+    "mntnId": "20000152",
+    "name": "도락산",
+    "peak": "도를 깨닫고 스스로 즐길만한 산",
+    "location": "충청북도 단양군 단성면, 대강면",
+    "region": "충청",
+    "elevation": 965,
+    "difficulty": "중급",
+    "duration": "4시간 24분",
+    "distance": 8.0,
+    "temp": 6.2,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424521&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000152",
+    "summary": "소백산과 월악산 중간에 위치하며, 단양8경인 하선암, 중선암과 사인암 등이 산재해 있는 바위산으로 경관이 수려한 점 등을 고려하여 선정, 남한강 지류인 단양천 10여km 구간에 있는 하선암(下仙岩)과 쌍룡폭포,옥렴대,명경대 등 웅장한 바위가 있는 중선암(中仙岩), 경천벽, 와룡암, 일사대, 명경담 등이 있는 상선암(上仙岩)이 특히 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 212
+      },
+      {
+        "label": "초입능선",
+        "alt": 452
+      },
+      {
+        "label": "중간안부",
+        "alt": 701
+      },
+      {
+        "label": "정상",
+        "alt": 965
+      },
+      {
+        "label": "하산기점",
+        "alt": 243
+      }
+    ],
+    "courses": [
+      {
+        "name": "도락산 대표 원점회귀 코스",
+        "distance": "8.0 km",
+        "duration": "4시간 24분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000155",
+    "mntnId": "20000155",
+    "name": "도봉산",
+    "peak": "거미줄처럼 얽힌 미로의 산",
+    "location": "서울특별시 도봉구, 경기도 의정부시 호원동ㆍ양주시 장흥면",
+    "region": "수도권",
+    "elevation": 740,
+    "difficulty": "초급",
+    "duration": "3시간 42분",
+    "distance": 7.0,
+    "temp": 7.6,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424374&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000155",
+    "summary": "최고봉인 자운봉을 중심으로 만장봉, 선인봉, 원도봉계곡, 용어천계곡, 송추계곡 등 경관이 수려하고 국립공원으로 지정(1983년)되어 있으며, 수도권 시민의 휴식처인 점 등을 고려하여 선정, 암벽등산에 최적지이며, 회룡사(回龍寺), 망월사(望月寺), 천축사(天竺寺), 보문사(普門寺) 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 162
+      },
+      {
+        "label": "초입능선",
+        "alt": 346
+      },
+      {
+        "label": "중간안부",
+        "alt": 537
+      },
+      {
+        "label": "정상",
+        "alt": 740
+      },
+      {
+        "label": "하산기점",
+        "alt": 186
+      }
+    ],
+    "courses": [
+      {
+        "name": "도봉산 대표 원점회귀 코스",
+        "distance": "7.0 km",
+        "duration": "3시간 42분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000165",
+    "mntnId": "20000165",
+    "name": "두륜산",
+    "peak": "삼재가 들지 않는 천하의 요새",
+    "location": "전라남도 해남군 삼산면ㆍ북일면ㆍ북평면ㆍ현산면",
+    "region": "전라",
+    "elevation": 700,
+    "difficulty": "초급",
+    "duration": "3시간 36분",
+    "distance": 6.8,
+    "temp": 7.8,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424361&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000165",
+    "summary": "한반도의 최남단 해남반도에 솟아 있는 산으로서 왕벚나무의 자생지가 있으며, 다도해를 조망하기에 적합하고 도립공원으로 지정(1972년)된 점 등을 감안하여 선정, 봄의 춘백, 여름의 녹음, 가을의 단풍, 겨울의 동백 등으로 유명하며 유자(柚子), 차(茶)의 산지로 알려져 있음. 보물 제320호인 삼층석탑을 비롯하여 많은 문화재를 보존하고 있는 대흥사(大興寺)가 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 154
+      },
+      {
+        "label": "초입능선",
+        "alt": 328
+      },
+      {
+        "label": "중간안부",
+        "alt": 508
+      },
+      {
+        "label": "정상",
+        "alt": 700
+      },
+      {
+        "label": "하산기점",
+        "alt": 177
+      }
+    ],
+    "courses": [
+      {
+        "name": "두륜산 대표 원점회귀 코스",
+        "distance": "6.8 km",
+        "duration": "3시간 36분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000167",
+    "mntnId": "20000167",
+    "name": "두타산",
+    "peak": "번뇌를 잠 재우는 무릉도원",
+    "location": "강원도 동해시 삼화동, 삼척시 미로면ㆍ하장면",
+    "region": "강원",
+    "elevation": 1357,
+    "difficulty": "상급",
+    "duration": "5시간 48분",
+    "distance": 11.1,
+    "temp": 3.9,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424506&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000167",
+    "summary": "무릉계곡 등 경관이 아름다운 점 등을 고려하여 선정, 삼화사(三和寺), 관음암(觀音庵), 두타산성(頭陀山城)이 있음. 바위에 50여개의 크고 작은 구멍이 패여 산이름이 붙여졌으며, 예로부터 기우제를 지내는 등 토속신앙의 기도처인 쉰움산(五十井山)이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 298
+      },
+      {
+        "label": "초입능선",
+        "alt": 636
+      },
+      {
+        "label": "중간안부",
+        "alt": 986
+      },
+      {
+        "label": "정상",
+        "alt": 1357
+      },
+      {
+        "label": "하산기점",
+        "alt": 342
+      }
+    ],
+    "courses": [
+      {
+        "name": "두타산 대표 원점회귀 코스",
+        "distance": "11.1 km",
+        "duration": "5시간 48분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000171",
+    "mntnId": "20000171",
+    "name": "마니산",
+    "peak": "역대 왕들이 하늘제를 올리던 산",
+    "location": "인천광역시 강화군 화도면",
+    "region": "수도권",
+    "elevation": 472,
+    "difficulty": "초급",
+    "duration": "3시간 06분",
+    "distance": 5.9,
+    "temp": 9.2,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423751&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000171",
+    "summary": "단군시조의 전설이 간직된 산으로 역사,문화적 가치 등을 고려하여 선정, 사적 제136호인 참성단(塹星壇), 함허동천, 사적 제130호인 삼랑산성이 있음. 또한 많은 보물을 보존하고 있는 정수사(淨水寺) 및 전등사(傳燈寺)등이 있으며, 성화를 채화하는 장소이기도 함",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 103
+      },
+      {
+        "label": "초입능선",
+        "alt": 221
+      },
+      {
+        "label": "중간안부",
+        "alt": 342
+      },
+      {
+        "label": "정상",
+        "alt": 472
+      },
+      {
+        "label": "하산기점",
+        "alt": 118
+      }
+    ],
+    "courses": [
+      {
+        "name": "마니산 대표 원점회귀 코스",
+        "distance": "5.9 km",
+        "duration": "3시간 06분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000176",
+    "mntnId": "20000176",
+    "name": "마이산",
+    "peak": "음양의 궁합을 맞춘 암수봉우리",
+    "location": "전라북도 진안군 진안읍ㆍ마령면",
+    "region": "전라",
+    "elevation": 687,
+    "difficulty": "초급",
+    "duration": "3시간 36분",
+    "distance": 6.7,
+    "temp": 7.9,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424039&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000176",
+    "summary": "특이한 지형을 이루고 있으며, 섬진강과 금강(錦江) 발원지이고 도립공원(1979년)으로 지정된 점 등을 고려하여 선정, 중생대 백악기에 습곡운동을 받아 융기된 역암이 침식작용에 의하여 형성된 산으로 산의 형상이 마치 말의 귀를 닮았다 하여 마이산으로 불려짐. 암마이산 남쪽 절벽 밑에 있는 80여개의 크고 작은 돌탑이 있는 탑사(塔寺)와 금당사(金塘寺)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 151
+      },
+      {
+        "label": "초입능선",
+        "alt": 322
+      },
+      {
+        "label": "중간안부",
+        "alt": 499
+      },
+      {
+        "label": "정상",
+        "alt": 687
+      },
+      {
+        "label": "하산기점",
+        "alt": 173
+      }
+    ],
+    "courses": [
+      {
+        "name": "마이산 대표 원점회귀 코스",
+        "distance": "6.7 km",
+        "duration": "3시간 36분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000217",
+    "mntnId": "20000217",
+    "name": "명성산",
+    "peak": "마의태자를 따라 울었던 울음산",
+    "location": "강원도 철원군 갈말읍, 경기도 포천시 영북면ㆍ이동면",
+    "region": "강원",
+    "elevation": 922,
+    "difficulty": "중급",
+    "duration": "4시간 12분",
+    "distance": 7.7,
+    "temp": 6.5,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424042&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000217",
+    "summary": "도평천(都坪川), 영평천(永平川), 한탄강의 수계를 이루며, 산세가 가파르고 곳곳에 바위가 어우러져 경관이 아름다운 점 등을 고려하여 선정, 산 북쪽으로 삼부연폭포와 남쪽으로 산정호수를 끼고 있음. 전설에 의하면 왕건(王建)에게 쫓기던 궁예(弓裔)가 피살되었던 곳으로 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 202
+      },
+      {
+        "label": "초입능선",
+        "alt": 432
+      },
+      {
+        "label": "중간안부",
+        "alt": 670
+      },
+      {
+        "label": "정상",
+        "alt": 922
+      },
+      {
+        "label": "하산기점",
+        "alt": 232
+      }
+    ],
+    "courses": [
+      {
+        "name": "명성산 대표 원점회귀 코스",
+        "distance": "7.7 km",
+        "duration": "4시간 12분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000218",
+    "mntnId": "20000218",
+    "name": "명지산",
+    "peak": "사방으로 산자락을 펼친 명지산",
+    "location": "경기도 가평군 북면ㆍ하면",
+    "region": "수도권",
+    "elevation": 1252,
+    "difficulty": "중급",
+    "duration": "5시간 30분",
+    "distance": 10.1,
+    "temp": 4.5,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424214&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000218",
+    "summary": "경기도내에서 두 번째로 높은 산으로 경기도의 최고봉인 화악산(1,468.3m)과 가평천을 사이에 하고 있으며, 강씨봉, 귀목봉, 청계산, 우목봉 등 산세가 웅장하고 군립공원으로 지정된 점 등을 감안하여 선정, 20여km를 흐르는 산 동쪽의 가평천 계곡과 익근리계곡의 명지폭포가 유명. 명지산 일대의 산과 계곡들은 경기도내에서는 첫째가는 심산유곡으로 알려져 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 275
+      },
+      {
+        "label": "초입능선",
+        "alt": 587
+      },
+      {
+        "label": "중간안부",
+        "alt": 910
+      },
+      {
+        "label": "정상",
+        "alt": 1252
+      },
+      {
+        "label": "하산기점",
+        "alt": 316
+      }
+    ],
+    "courses": [
+      {
+        "name": "명지산 대표 원점회귀 코스",
+        "distance": "10.1 km",
+        "duration": "5시간 30분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000219",
+    "mntnId": "20000219",
+    "name": "모악산",
+    "peak": "호남사경의 하나",
+    "location": "전라북도 김제시 금산면ㆍ전주시 완산구ㆍ완주군 구이면",
+    "region": "전라",
+    "elevation": 795,
+    "difficulty": "중급",
+    "duration": "3시간 42분",
+    "distance": 6.8,
+    "temp": 7.2,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423442&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000219",
+    "summary": "진달래와 철쭉이 유명한 호남 4경의 하나이며, 도립공원으로 지정(1971년)된 점 등을 고려하여 선정, 신라 말에 견훤이 이 곳을 근거로 후백제를 일으켰다고 전해짐. 국보 제62호인 미륵전을 비롯하여 대적광전(보물 제467호) 혜덕왕사응탑비(보물 제24호) 5층석탑(보물 제27호)등 많은 문화재가 있는 금산사(金山寺)가 있음. 특히 미륵전에 있는 높이 11.82m나 되는 미륵불이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 174
+      },
+      {
+        "label": "초입능선",
+        "alt": 372
+      },
+      {
+        "label": "중간안부",
+        "alt": 577
+      },
+      {
+        "label": "정상",
+        "alt": 795
+      },
+      {
+        "label": "하산기점",
+        "alt": 200
+      }
+    ],
+    "courses": [
+      {
+        "name": "모악산 대표 원점회귀 코스",
+        "distance": "6.8 km",
+        "duration": "3시간 42분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000225",
+    "mntnId": "20000225",
+    "name": "무등산",
+    "peak": "빛고을 광주의 얼굴",
+    "location": "광주광역시 동구, 전라남도 담양군 남면ㆍ화순군 이서면",
+    "region": "전라",
+    "elevation": 1186,
+    "difficulty": "중급",
+    "duration": "5시간 12분",
+    "distance": 9.6,
+    "temp": 4.9,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424510&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000225",
+    "summary": "최고봉인 천왕봉 가까이에는 원기둥 모양의 절리(節理)가 발달하여 기암괴석의 경치가 뛰어나고, 도시민의 휴식처이며, 도립공원으로 지정(1972년)된 점 등을 고려하여 선정보물 제131호인 철조비로자나불좌상 등이 있는 증심사(證心寺)와 원효사(元曉寺)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 260
+      },
+      {
+        "label": "초입능선",
+        "alt": 556
+      },
+      {
+        "label": "중간안부",
+        "alt": 861
+      },
+      {
+        "label": "정상",
+        "alt": 1186
+      },
+      {
+        "label": "하산기점",
+        "alt": 299
+      }
+    ],
+    "courses": [
+      {
+        "name": "무등산 대표 원점회귀 코스",
+        "distance": "9.6 km",
+        "duration": "5시간 12분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000227",
+    "mntnId": "20000227",
+    "name": "무학산",
+    "peak": "산세를 보아하니 춤추는 학 같아",
+    "location": "경상남도 창원시 교방동",
+    "region": "경상",
+    "elevation": 761,
+    "difficulty": "중급",
+    "duration": "3시간 30분",
+    "distance": 6.6,
+    "temp": 7.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424044&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000227",
+    "summary": "도시민의 휴식처로서 경관이 좋은 아기자기한 능선과 다도해를 바라다보는 조망이 좋은 점 등을 고려하여 선정정상 북서쪽에 있는 시루봉 일대의 바위는 좋은 암벽등반 훈련장임. 예전부터 양조업이 성할 정도로 수질이 좋음 서원골 입구에 최치원의 제자들이 세운 관해정(觀海亭)이 있고 부근 원각사, 백운사 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 167
+      },
+      {
+        "label": "초입능선",
+        "alt": 357
+      },
+      {
+        "label": "중간안부",
+        "alt": 553
+      },
+      {
+        "label": "정상",
+        "alt": 761
+      },
+      {
+        "label": "하산기점",
+        "alt": 192
+      }
+    ],
+    "courses": [
+      {
+        "name": "무학산 대표 원점회귀 코스",
+        "distance": "6.6 km",
+        "duration": "3시간 30분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000242",
+    "mntnId": "20000242",
+    "name": "미륵산",
+    "peak": "봉화대 자취 간직한 미륵신앙의 본산",
+    "location": "경상남도 통영시 산양읍ㆍ봉평동",
+    "region": "경상",
+    "elevation": 458,
+    "difficulty": "초급",
+    "duration": "3시간 06분",
+    "distance": 5.8,
+    "temp": 9.3,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423756&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000242",
+    "summary": "충무시와 연육교로 이어지는 미륵도(彌勒島)의 복판에 솟은 산으로 한려해상국립공원의 아름다운 경관을 한눈에 조망할 수 있는 등 경관이 아름다운 점 등을 고려하여 선정지형도에는 용화산(龍華山)으로 표기되어 있으며, 석조여래상(경남유형문화재 43호)과 고려중기의 작품인 지장보살상과 시왕상 등이 보존되어 있는 용화사(龍華寺)가 있음. 도솔선사(兜率禪師)가 창건한 도솔암, 관음사(觀音寺), 봉수대터 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 100
+      },
+      {
+        "label": "초입능선",
+        "alt": 214
+      },
+      {
+        "label": "중간안부",
+        "alt": 332
+      },
+      {
+        "label": "정상",
+        "alt": 458
+      },
+      {
+        "label": "하산기점",
+        "alt": 114
+      }
+    ],
+    "courses": [
+      {
+        "name": "미륵산 대표 원점회귀 코스",
+        "distance": "5.8 km",
+        "duration": "3시간 06분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000247",
+    "mntnId": "20000247",
+    "name": "민주지산",
+    "peak": "화전민터가 있는 원시숲",
+    "location": "충청북도 영동군 상촌면ㆍ용화면, 전라북도 무주군 설천면, 경상북도 김천시 부항면",
+    "region": "충청",
+    "elevation": 1241,
+    "difficulty": "중급",
+    "duration": "5시간 30분",
+    "distance": 10.0,
+    "temp": 4.6,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423585&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000247",
+    "summary": "1000m 이상의 고산준봉을 거느리고 울창한 산림과 바위가 어우러져 있으며, 국내 최대 원시림 계곡인 물한계곡이 있는 점 등을 고려하여 선정물이 차다는 한천마을 상류에서부터 약 20㎞를 흐르는 깊은 계곡으로, 원시림 등이 잘 보존된 손꼽히는 생태관광지인 물한계곡(勿閑溪谷)이 특히 유명. 정상 남쪽 50m쯤 아래에는 삼두마애불상이 있음. 충북, 전북, 경북의 경계인 삼도봉과 연접",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 273
+      },
+      {
+        "label": "초입능선",
+        "alt": 582
+      },
+      {
+        "label": "중간안부",
+        "alt": 902
+      },
+      {
+        "label": "정상",
+        "alt": 1241
+      },
+      {
+        "label": "하산기점",
+        "alt": 313
+      }
+    ],
+    "courses": [
+      {
+        "name": "민주지산 대표 원점회귀 코스",
+        "distance": "10.0 km",
+        "duration": "5시간 30분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000261",
+    "mntnId": "20000261",
+    "name": "방장산",
+    "peak": "나그네의 봇짐을 털던 도적떼의 은둔지",
+    "location": "전라남도 장성군, 전라북도 고창군 신림면ㆍ정읍시 입암면",
+    "region": "전라",
+    "elevation": 733,
+    "difficulty": "초급",
+    "duration": "3시간 42분",
+    "distance": 6.9,
+    "temp": 7.6,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423605&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000261",
+    "summary": "옛부터 지리산, 무등산과 함께 호남의 삼신산으로 불려져 왔으며, 전북과 전남을 양분하는 산으로서 산세가 웅장하고 자연휴양림인 점 등을 고려하여 선정. 옛이름은 방등산으로 백제가요중 \"방등산가\"의 방등산이 바로 방장산임. 정상에서 멀리 서해바다와 동쪽으로 무등산이 보임",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 161
+      },
+      {
+        "label": "초입능선",
+        "alt": 344
+      },
+      {
+        "label": "중간안부",
+        "alt": 532
+      },
+      {
+        "label": "정상",
+        "alt": 733
+      },
+      {
+        "label": "하산기점",
+        "alt": 185
+      }
+    ],
+    "courses": [
+      {
+        "name": "방장산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 42분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000262",
+    "mntnId": "20000262",
+    "name": "방태산",
+    "peak": "깊은 산속 옹달샘",
+    "location": "강원도 인제군 기린면, 상남면",
+    "region": "강원",
+    "elevation": 1445,
+    "difficulty": "상급",
+    "duration": "6시간 12분",
+    "distance": 11.9,
+    "temp": 3.3,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424075&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000262",
+    "summary": "가칠봉(1,241.1m), 응복산(1,156m), 구룡덕봉(1,389m), 주걱봉(1,444m) 등 고산준봉을 거느리고 있으며 한국에서 가장 큰 자연림이라고 할 정도로 나무들이 울창하고, 희귀식물과 희귀어종이 많은 생태적 특성 등을 고려하여 선정정감록에는 난을 피해 숨을만한 피난처로 기록되어 있음. 자연휴양림이 있으며, 높이 10m의 이폭포와 3m의 저폭포가 있는 적가리골 및 방동약수, 개인약수 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 317
+      },
+      {
+        "label": "초입능선",
+        "alt": 677
+      },
+      {
+        "label": "중간안부",
+        "alt": 1050
+      },
+      {
+        "label": "정상",
+        "alt": 1445
+      },
+      {
+        "label": "하산기점",
+        "alt": 364
+      }
+    ],
+    "courses": [
+      {
+        "name": "방태산 대표 원점회귀 코스",
+        "distance": "11.9 km",
+        "duration": "6시간 12분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000263",
+    "mntnId": "20000263",
+    "name": "백덕산",
+    "peak": "주능선에 피어나는 설화",
+    "location": "강원도 평창군 방림면, 횡성군 안흥면, 영월군 수주면",
+    "region": "강원",
+    "elevation": 1350,
+    "difficulty": "상급",
+    "duration": "5시간 48분",
+    "distance": 11.0,
+    "temp": 3.9,
+    "featured": false,
+    "themes": [
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423923&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000263",
+    "summary": "사자산(1180.4m), 삿갓봉(1028.8m), 솟매봉(882.7m) 등이 솟아 있어 산세가 웅장하고 골이 깊은 등 경관이 좋으며, 평창강(平昌江)과 주천강(酒泉江)의 수계인 점 등을 고려하여 선정, 신라 때 자장율사가 창건하였다고 전해지는 법흥사(法興寺)와 경내에 있는 보물 제612호로 지정된 징효대사보인탑이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 297
+      },
+      {
+        "label": "초입능선",
+        "alt": 633
+      },
+      {
+        "label": "중간안부",
+        "alt": 981
+      },
+      {
+        "label": "정상",
+        "alt": 1350
+      },
+      {
+        "label": "하산기점",
+        "alt": 341
+      }
+    ],
+    "courses": [
+      {
+        "name": "백덕산 대표 원점회귀 코스",
+        "distance": "11.0 km",
+        "duration": "5시간 48분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000276",
+    "mntnId": "20000276",
+    "name": "백암산",
+    "peak": "산하면 내장, 고적하면 백암",
+    "location": "전라북도 순창군 복흥면, 전라남도 장성군 북하면",
+    "region": "전라",
+    "elevation": 741,
+    "difficulty": "초급",
+    "duration": "3시간 42분",
+    "distance": 7.0,
+    "temp": 7.6,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424239&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000276",
+    "summary": "봄이면 백양, 가을이면 내장이라 하듯이 경관이 수려하고 천연기념물인 비자나무와 굴거리나무가 집단분포하고 있으며, 내장산국립공원구역에 포함되어 있는 점 등을 고려하여 선정, 학바위, 백양산 12경, 영천굴 등이 있음. 소요대사부도, 대웅전, 극락보전, 사천왕문을 포함하여 청류암의 관음전, 경관이 아름다운 쌍계루 등 수많은 문화유산들을 보존하고 있는 백양사(白羊寺)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 163
+      },
+      {
+        "label": "초입능선",
+        "alt": 347
+      },
+      {
+        "label": "중간안부",
+        "alt": 538
+      },
+      {
+        "label": "정상",
+        "alt": 741
+      },
+      {
+        "label": "하산기점",
+        "alt": 187
+      }
+    ],
+    "courses": [
+      {
+        "name": "백암산 대표 원점회귀 코스",
+        "distance": "7.0 km",
+        "duration": "3시간 42분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000279",
+    "mntnId": "20000279",
+    "name": "백운산",
+    "peak": "경기도와 강원도의 경계, 카라멜고개",
+    "location": "경기도 포천시 이동면, 강원도 화천군 사내면",
+    "region": "강원",
+    "elevation": 903,
+    "difficulty": "중급",
+    "duration": "4시간 06분",
+    "distance": 7.6,
+    "temp": 6.6,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424389&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000279",
+    "summary": "수려한 계곡미를 가지고 있으며 광덕산, 국망봉, 박달봉 등과 같은 높은 봉우리들과 무리를 이뤄 계곡 단애(斷崖) 등 독특한 경관을 가지고 있는 점 등을 고려하여 선정, 백운동 계곡 및 신라 말 도선이 창건하였다고 전하는 흥룡사(興龍寺)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 198
+      },
+      {
+        "label": "초입능선",
+        "alt": 423
+      },
+      {
+        "label": "중간안부",
+        "alt": 656
+      },
+      {
+        "label": "정상",
+        "alt": 903
+      },
+      {
+        "label": "하산기점",
+        "alt": 227
+      }
+    ],
+    "courses": [
+      {
+        "name": "백운산 대표 원점회귀 코스",
+        "distance": "7.6 km",
+        "duration": "4시간 06분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20001076",
+    "mntnId": "20001076",
+    "name": "백운산",
+    "peak": "태고의 신비를 간직한 천혜의 비경",
+    "location": "강원도 정선군 신동읍, 평창군 미탄면",
+    "region": "강원",
+    "elevation": 883,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.5,
+    "temp": 6.7,
+    "featured": false,
+    "themes": [
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423472&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20001076",
+    "summary": "동강의 가운데에 위치하고 있어 경관이 아름답고, 조망이 좋으며 생태계보존지역으로 지정되어있는 점 등을 고려하여 선정 흰구름이 늘 끼어 있는데서 산 이름이 유래, 오대산에서 발원하는 오대천과 조양강(朝陽江)을 모아 남한강으로 흐르는 동강 및 천연기념물 제260호로 지정(1979년)된 백룡동굴(白龍洞窟)이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 194
+      },
+      {
+        "label": "초입능선",
+        "alt": 414
+      },
+      {
+        "label": "중간안부",
+        "alt": 641
+      },
+      {
+        "label": "정상",
+        "alt": 883
+      },
+      {
+        "label": "하산기점",
+        "alt": 223
+      }
+    ],
+    "courses": [
+      {
+        "name": "백운산 대표 원점회귀 코스",
+        "distance": "7.5 km",
+        "duration": "4시간 00분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000281",
+    "mntnId": "20000281",
+    "name": "백운산",
+    "peak": "또아리봉에서 바라본 낙조",
+    "location": "전라남도 광양시 봉강면ㆍ옥룡면ㆍ진상면ㆍ다압면, 구례군 간전면",
+    "region": "전라",
+    "elevation": 1222,
+    "difficulty": "중급",
+    "duration": "5시간 24분",
+    "distance": 9.9,
+    "temp": 4.7,
+    "featured": false,
+    "themes": [
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423672&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000281",
+    "summary": "주봉을 중심으로 하여 또아리봉과 도솔봉, 매봉, 억불봉 등 산세가 웅장하며 경관이 수려하고 억새풀과 철쭉 군락, 온.한대 900종의 식물이 서식하는 등 경관.생태적 특징을 고려하여 선정, 자연휴양림이 있으며, 백운사(白雲寺), 성불사(成佛寺) 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 268
+      },
+      {
+        "label": "초입능선",
+        "alt": 573
+      },
+      {
+        "label": "중간안부",
+        "alt": 888
+      },
+      {
+        "label": "정상",
+        "alt": 1222
+      },
+      {
+        "label": "하산기점",
+        "alt": 308
+      }
+    ],
+    "courses": [
+      {
+        "name": "백운산 대표 원점회귀 코스",
+        "distance": "9.9 km",
+        "duration": "5시간 24분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000775",
+    "mntnId": "20000775",
+    "name": "변산",
+    "peak": "호남정맥에서 독립된 산군 형성",
+    "location": "전라북도 부안군 변산면, 상서면, 진서면",
+    "region": "전라",
+    "elevation": 459,
+    "difficulty": "초급",
+    "duration": "3시간 06분",
+    "distance": 5.8,
+    "temp": 9.2,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423556&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000775",
+    "summary": "울창한 산과 계곡, 모래해안과 암석해안 및 사찰 등이 어울려 뛰어난 경관을 이루고 있으며 국립공원으로 지정(1988년)된 점 등을 고려하여 선정, 산이면서 바다와 직접 닿아 있는 특징이 있음. 직소폭포, 가마소, 봉래구곡, 채석강, 적벽강 및 내소사, 개암사 등 사찰과 호랑가시나무, 꽝꽝나무 등 희귀동.식물이 서식",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 100
+      },
+      {
+        "label": "초입능선",
+        "alt": 214
+      },
+      {
+        "label": "중간안부",
+        "alt": 333
+      },
+      {
+        "label": "정상",
+        "alt": 459
+      },
+      {
+        "label": "하산기점",
+        "alt": 114
+      }
+    ],
+    "courses": [
+      {
+        "name": "변산 대표 원점회귀 코스",
+        "distance": "5.8 km",
+        "duration": "3시간 06분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000317",
+    "mntnId": "20000317",
+    "name": "북한산",
+    "peak": "가거라 삼각산아, 다시 보자 한강수야",
+    "location": "서울특별시 강북구ㆍ성북구ㆍ종로구ㆍ은평구, 경기도 고양시ㆍ양주시",
+    "region": "수도권",
+    "elevation": 835,
+    "difficulty": "중급",
+    "duration": "3시간 48분",
+    "distance": 7.1,
+    "temp": 7.0,
+    "featured": true,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424203&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000317",
+    "summary": "최고봉인 백운대를 위시하여 인수봉, 만경대, 노적봉 등 경관이 수려하고 도시민들의 휴식처이며 국립공원으로 지정(1983년)되어 있는 점 등을 고려하여 선정, 북한산성, 우이동계곡, 정릉계곡, 세검정계곡 등이 유명. 도선국사가 창건한 도선사(道詵寺), 태고사(太古寺), 화계사(華溪寺), 문수사(文殊寺), 진관사(津寬寺) 등 수많은 고찰이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 183
+      },
+      {
+        "label": "초입능선",
+        "alt": 391
+      },
+      {
+        "label": "중간안부",
+        "alt": 606
+      },
+      {
+        "label": "정상",
+        "alt": 835
+      },
+      {
+        "label": "하산기점",
+        "alt": 210
+      }
+    ],
+    "courses": [
+      {
+        "name": "북한산 대표 원점회귀 코스",
+        "distance": "7.1 km",
+        "duration": "3시간 48분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000329",
+    "mntnId": "20000329",
+    "name": "비슬산",
+    "peak": "대구 남쪽에 품 넓게 우뚝 솟은 산",
+    "location": "대구광역시 달성군 옥포면ㆍ유가면ㆍ가창면, 경상북도 청도군 각북면",
+    "region": "경상",
+    "elevation": 1083,
+    "difficulty": "중급",
+    "duration": "4시간 48분",
+    "distance": 8.9,
+    "temp": 5.5,
+    "featured": false,
+    "themes": [
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423750&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000329",
+    "summary": "봄에는 진달래, 가을에는 억새 등 경관이 아름다우며, 조망이 좋고 군립공원으로 지정된 점 등을 고려하여 선정, 북쪽의 팔공산과 함께 대구분지를 형성하며 낙동강을 끼고 있음. 고려말 공민왕 7년(1358년) 진보법사가 창건한 소재사(消災寺) 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 238
+      },
+      {
+        "label": "초입능선",
+        "alt": 508
+      },
+      {
+        "label": "중간안부",
+        "alt": 787
+      },
+      {
+        "label": "정상",
+        "alt": 1083
+      },
+      {
+        "label": "하산기점",
+        "alt": 273
+      }
+    ],
+    "courses": [
+      {
+        "name": "비슬산 대표 원점회귀 코스",
+        "distance": "8.9 km",
+        "duration": "4시간 48분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000702",
+    "mntnId": "20000702",
+    "name": "삼악산",
+    "peak": "물, 나무, 골짜기가 연출하는 풍류의 산",
+    "location": "강원도 춘천시 서면",
+    "region": "강원",
+    "elevation": 655,
+    "difficulty": "초급",
+    "duration": "3시간 30분",
+    "distance": 6.6,
+    "temp": 8.1,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424483&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000702",
+    "summary": "고고시대에 형성된 등선계곡과 맥국시대의 산성터가 있는 유서깊은 산으로 기암괴석의 경관이 아름답고, 의암호와 북한강을 굽어보는 조망이 좋은 점 등을 고려하여 선정, 남쪽 골짜기 초입의 협곡과 등선폭포(登仙瀑布)가 특히 유명하고, 흥국사(興國寺), 금선사(金仙寺), 상원사(上院寺) 등 7개 사찰이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 144
+      },
+      {
+        "label": "초입능선",
+        "alt": 307
+      },
+      {
+        "label": "중간안부",
+        "alt": 476
+      },
+      {
+        "label": "정상",
+        "alt": 655
+      },
+      {
+        "label": "하산기점",
+        "alt": 165
+      }
+    ],
+    "courses": [
+      {
+        "name": "삼악산 대표 원점회귀 코스",
+        "distance": "6.6 km",
+        "duration": "3시간 30분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000370",
+    "mntnId": "20000370",
+    "name": "서대산",
+    "peak": "배필을 찾아주는 직녀탄금대 약수",
+    "location": "충청남도 금산군 추부면ㆍ군북면, 충청북도 옥천군 군서면",
+    "region": "충청",
+    "elevation": 905,
+    "difficulty": "중급",
+    "duration": "4시간 06분",
+    "distance": 7.6,
+    "temp": 6.6,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423463&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000370",
+    "summary": "충청남도에서는 제일 높은 산으로 곳곳에 기암괴석과 바위 절벽이 있어 중부의 금강이라고 일컬을 정도로 경관이 아름다우며, 산정에서의 조망이 좋은 점 등을 고려하여 선정, 용굴, 사자굴, 견우장년대, 직녀탄금대, 북두칠성바위 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 199
+      },
+      {
+        "label": "초입능선",
+        "alt": 424
+      },
+      {
+        "label": "중간안부",
+        "alt": 657
+      },
+      {
+        "label": "정상",
+        "alt": 905
+      },
+      {
+        "label": "하산기점",
+        "alt": 228
+      }
+    ],
+    "courses": [
+      {
+        "name": "서대산 대표 원점회귀 코스",
+        "distance": "7.6 km",
+        "duration": "4시간 06분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000383",
+    "mntnId": "20000383",
+    "name": "선운산",
+    "peak": "구름속에 선을 닦는 동백산",
+    "location": "전라북도 고창군 아산면ㆍ심원면ㆍ해리면",
+    "region": "전라",
+    "elevation": 334,
+    "difficulty": "초급",
+    "duration": "2시간 54분",
+    "distance": 5.3,
+    "temp": 10.0,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424537&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000383",
+    "summary": "산세는 별로 크지 않으나 숲이 울창하고 곳곳이 기암괴석으로 이루어져 있어 경관이 빼어나며 천연기념물 제184호인 동백나무 숲이 있는 등 생태적 가치가 크고 도립공원으로 지정(1979년)된 점 등을 고려하여 선정, 백제 위덕왕 24년(577년) 검단선사가 창건한 선운사(禪雲寺)와 수령 5백년의 동백나무 ３천여 그루가 군락을 이루고 있는 선운사 동백 숲이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 80
+      },
+      {
+        "label": "초입능선",
+        "alt": 161
+      },
+      {
+        "label": "중간안부",
+        "alt": 245
+      },
+      {
+        "label": "정상",
+        "alt": 334
+      },
+      {
+        "label": "하산기점",
+        "alt": 92
+      }
+    ],
+    "courses": [
+      {
+        "name": "선운산 대표 원점회귀 코스",
+        "distance": "5.3 km",
+        "duration": "2시간 54분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000386",
+    "mntnId": "20000386",
+    "name": "설악산",
+    "peak": "섬세한 비경 두루 갖춘 팔방미인",
+    "location": "강원도 속초시 설악동, 인제군 북면ㆍ인제읍, 양양군 서면ㆍ강현면",
+    "region": "강원",
+    "elevation": 1708,
+    "difficulty": "상급",
+    "duration": "7시간 30분",
+    "distance": 14.6,
+    "temp": 1.8,
+    "featured": true,
+    "themes": [
+      "암릉 산행",
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423772&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000386",
+    "summary": "남한에서 세 번째로 높은 봉우리인 한계령, 마등령, 미시령 등 수많은 고개와 산줄기 계곡들이 어우러져 한국을 대표하는 산악미의 극치를 이루고 있으며, 국립공원(1970년 지정) 및 유네스코의 생물권 보존지역으로 지정(1982년)되어 관리되고 있는 점 등을 고려하여 선정, 백담사(百潭寺), 봉정암(鳳頂菴), 신흥사(新興寺), 계조암(繼祖菴), 오세암(五歲庵), 흔들바위, 토왕성폭포, 대승폭포 등이 특히 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 375
+      },
+      {
+        "label": "초입능선",
+        "alt": 801
+      },
+      {
+        "label": "중간안부",
+        "alt": 1241
+      },
+      {
+        "label": "정상",
+        "alt": 1708
+      },
+      {
+        "label": "하산기점",
+        "alt": 431
+      }
+    ],
+    "courses": [
+      {
+        "name": "설악산 대표 원점회귀 코스",
+        "distance": "14.6 km",
+        "duration": "7시간 30분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000389",
+    "mntnId": "20000389",
+    "name": "성인봉",
+    "peak": "풍랑을 이겨낸 겨레의 기상",
+    "location": "경상북도 울릉군 울릉읍 서면ㆍ북면",
+    "region": "경상",
+    "elevation": 986,
+    "difficulty": "중급",
+    "duration": "4시간 24분",
+    "distance": 8.2,
+    "temp": 6.1,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424234&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000389",
+    "summary": "휴화산인 울릉도의 최고봉으로서 울릉도 모든 하천의 수원을 이루고, 식생이 특이한 원시림이 잘 보전되어 있는 점 등을 감안하여 선정, 울릉도에서는 유일하게 평지를 이룬 나리분지(羅里盆地)와 천연기념물 제189호로 지정(1967년)된 원시림에 유명. 나리동의 울릉국화 섬백리향의 군락은 천연기념물 제52호(1962년)로 지정되어 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 216
+      },
+      {
+        "label": "초입능선",
+        "alt": 462
+      },
+      {
+        "label": "중간안부",
+        "alt": 716
+      },
+      {
+        "label": "정상",
+        "alt": 986
+      },
+      {
+        "label": "하산기점",
+        "alt": 248
+      }
+    ],
+    "courses": [
+      {
+        "name": "성인봉 대표 원점회귀 코스",
+        "distance": "8.2 km",
+        "duration": "4시간 24분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000397",
+    "mntnId": "20000397",
+    "name": "소백산",
+    "peak": "퇴계 이황이 시 쓰던 산",
+    "location": "경상북도 영주시 풍기읍, 충청북도 단양군 단양읍",
+    "region": "충청",
+    "elevation": 1439,
+    "difficulty": "상급",
+    "duration": "6시간 12분",
+    "distance": 11.9,
+    "temp": 3.4,
+    "featured": false,
+    "themes": [
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424235&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000397",
+    "summary": "국망봉에서 비로봉, 연화봉으로 이어지는 해발 1,300여m의 일대 산군으로 1,000m이상은 고원지대와 같은 초원을 이루고 있으며, 국망천과 낙동강 상류로 들어가는 죽계천이 시작되고 국립공원으로 지정(1987년)된 점 등을 고려하여 선정, 주봉인 비로봉 일대에는 주목군락지(천연기념물 제244호)와 한국산 에델바이스인 솜다리가 군락을 이루고 있음. 희방사(喜方寺), 구인사, 소수서원(紹修書院 : 사적 제55호), 부석사(浮石寺), 온달성, 국립천문대 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 316
+      },
+      {
+        "label": "초입능선",
+        "alt": 675
+      },
+      {
+        "label": "중간안부",
+        "alt": 1045
+      },
+      {
+        "label": "정상",
+        "alt": 1439
+      },
+      {
+        "label": "하산기점",
+        "alt": 363
+      }
+    ],
+    "courses": [
+      {
+        "name": "소백산 대표 원점회귀 코스",
+        "distance": "11.9 km",
+        "duration": "6시간 12분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000398",
+    "mntnId": "20000398",
+    "name": "소요산",
+    "peak": "말발굽 모양을 한 경기도의 소금강",
+    "location": "경기도 동두천시, 포천시 신북면",
+    "region": "수도권",
+    "elevation": 587,
+    "difficulty": "초급",
+    "duration": "3시간 24분",
+    "distance": 6.3,
+    "temp": 8.5,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424236&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000398",
+    "summary": "규모는 작으나 상백운대, 하백운대, 중백운대 등 경관이 아름답고, 등산인의 선호도가 높아 \"81년 국민관광지로 지정된 점을 고려하여 선정, 원효폭포, 청량폭포, 선녀탕절벽과 가을철 단풍이 유명하며, 신라 무열왕 1년(654년)에 원효대사가 창건하였다고 전해지는 자재암이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 129
+      },
+      {
+        "label": "초입능선",
+        "alt": 275
+      },
+      {
+        "label": "중간안부",
+        "alt": 426
+      },
+      {
+        "label": "정상",
+        "alt": 587
+      },
+      {
+        "label": "하산기점",
+        "alt": 148
+      }
+    ],
+    "courses": [
+      {
+        "name": "소요산 대표 원점회귀 코스",
+        "distance": "6.3 km",
+        "duration": "3시간 24분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000399",
+    "mntnId": "20000399",
+    "name": "속리산",
+    "peak": "속세를 등진 이들의 회심처",
+    "location": "경상북도 상주시 화북면, 충청북도 보은군 내속리면",
+    "region": "충청",
+    "elevation": 1058,
+    "difficulty": "중급",
+    "duration": "4시간 42분",
+    "distance": 8.7,
+    "temp": 5.7,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424069&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000399",
+    "summary": "예로부터 산세가 수려하여 제2금강 또는 소금강이라고도 불리울 정도로 경관이 아름답고 망개나무, 미선나무 등 1,000여 종이 넘는 동식물이 서식하고 있으며, 국립공원으로 지정(1970년)된 점 등을 고려하여 선정, 법주사(法住寺), 문장대, 천연기념물 제103호인 정이품송(正二品松) 및 천연기념물 제207호인 망개나무가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 232
+      },
+      {
+        "label": "초입능선",
+        "alt": 496
+      },
+      {
+        "label": "중간안부",
+        "alt": 768
+      },
+      {
+        "label": "정상",
+        "alt": 1058
+      },
+      {
+        "label": "하산기점",
+        "alt": 266
+      }
+    ],
+    "courses": [
+      {
+        "name": "속리산 대표 원점회귀 코스",
+        "distance": "8.7 km",
+        "duration": "4시간 42분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000422",
+    "mntnId": "20000422",
+    "name": "신불산",
+    "peak": "광활한 억새밭이 펼쳐진 영남 알프스",
+    "location": "울산광역시 울주군 삼남면ㆍ상북면",
+    "region": "경상",
+    "elevation": 1159,
+    "difficulty": "중급",
+    "duration": "5시간 06분",
+    "distance": 9.4,
+    "temp": 5.0,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423920&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000422",
+    "summary": "영남알프스 산군에 속하는 산으로 능선에는 광활한 억새와 바위절벽, 완만한 지대가 조화를 이루고 있으며 작천계곡, 파래소폭포 등이 있고 군립공원인 점 등을 고려하여 선정, 신불산 폭포자연휴양림 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 254
+      },
+      {
+        "label": "초입능선",
+        "alt": 543
+      },
+      {
+        "label": "중간안부",
+        "alt": 842
+      },
+      {
+        "label": "정상",
+        "alt": 1159
+      },
+      {
+        "label": "하산기점",
+        "alt": 292
+      }
+    ],
+    "courses": [
+      {
+        "name": "신불산 대표 원점회귀 코스",
+        "distance": "9.4 km",
+        "duration": "5시간 06분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000451",
+    "mntnId": "20000451",
+    "name": "연화산",
+    "peak": "병을 고치는 신비의 옥천샘",
+    "location": "경상남도 고성군 개천면ㆍ영현면",
+    "region": "경상",
+    "elevation": 524,
+    "difficulty": "초급",
+    "duration": "3시간 12분",
+    "distance": 6.1,
+    "temp": 8.9,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423776&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000451",
+    "summary": "경관이 아름답고 오래된 사찰과 문화재가 많으며 도립공원으로 지정(1983년)된 점 등을 고려하여 선정, 산 중턱에 큰 대밭이 있음. 유서 깊은 옥천사(玉泉寺)와 연대암,백련암, 청연암 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 115
+      },
+      {
+        "label": "초입능선",
+        "alt": 245
+      },
+      {
+        "label": "중간안부",
+        "alt": 380
+      },
+      {
+        "label": "정상",
+        "alt": 524
+      },
+      {
+        "label": "하산기점",
+        "alt": 132
+      }
+    ],
+    "courses": [
+      {
+        "name": "연화산 대표 원점회귀 코스",
+        "distance": "6.1 km",
+        "duration": "3시간 12분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000455",
+    "mntnId": "20000455",
+    "name": "오대산",
+    "peak": "한 승려의 희생으로 소실위기를 모면한 상원사",
+    "location": "강원도 평창군 진부면, 홍천군 내면, 강릉시 연곡면",
+    "region": "강원",
+    "elevation": 1565,
+    "difficulty": "상급",
+    "duration": "6시간 48분",
+    "distance": 13.2,
+    "temp": 2.6,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423777&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000455",
+    "summary": "국내 제일의 산림지대를 이루고 있으며, 경관이 수려하여 국립공원으로 지정(1975년)된 점 등을 고려하여 선정, 연꽃모양으로 둘러선 다섯 개의 봉우리가 모두 모나지 않고 평평한 대지를 이루고 있는데서 산이름이 유래. 월정사(月精寺), 적멸보궁(寂滅寶宮), 상원사(上院寺)가 있음. 골짜기마다 사찰, 암자 등 많은 불교유적이 산재해 있는 등 우리나라 최고의 불교 성지로 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 344
+      },
+      {
+        "label": "초입능선",
+        "alt": 734
+      },
+      {
+        "label": "중간안부",
+        "alt": 1137
+      },
+      {
+        "label": "정상",
+        "alt": 1565
+      },
+      {
+        "label": "하산기점",
+        "alt": 395
+      }
+    ],
+    "courses": [
+      {
+        "name": "오대산 대표 원점회귀 코스",
+        "distance": "13.2 km",
+        "duration": "6시간 48분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000456",
+    "mntnId": "20000456",
+    "name": "오봉산",
+    "peak": "동양화속에 다섯 개 바위",
+    "location": "강원도 춘천시 북산면, 화천군 간동면",
+    "region": "강원",
+    "elevation": 777,
+    "difficulty": "중급",
+    "duration": "3시간 36분",
+    "distance": 6.7,
+    "temp": 7.3,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423469&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000456",
+    "summary": "산세는 크지 않으나 바위와 수목이 어우러진 경관이 아름다운 점 등을 고려하여 선정, 다섯 개의 바위 봉이 연이어 솟아있는 데서 산이름이 유래. 신라때 아도화상이 창건하였다고 전해지는 청평사(淸平寺)와 구성폭포가 유명. 청평사 경내에 있는 보물 제164호인 회전문이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 170
+      },
+      {
+        "label": "초입능선",
+        "alt": 364
+      },
+      {
+        "label": "중간안부",
+        "alt": 564
+      },
+      {
+        "label": "정상",
+        "alt": 777
+      },
+      {
+        "label": "하산기점",
+        "alt": 195
+      }
+    ],
+    "courses": [
+      {
+        "name": "오봉산 대표 원점회귀 코스",
+        "distance": "6.7 km",
+        "duration": "3시간 36분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000476",
+    "mntnId": "20000476",
+    "name": "용문산",
+    "peak": "조선 개국으로 다시 태어난 미지산",
+    "location": "경기도 양평군 용문면ㆍ옥천면",
+    "region": "수도권",
+    "elevation": 1157,
+    "difficulty": "중급",
+    "duration": "5시간 06분",
+    "distance": 9.4,
+    "temp": 5.1,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423572&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000476",
+    "summary": "옛부터 경기의 금강산이라 불리워질 만큼 기암괴석과 고산준령을 고루 갖춘 경관이 뛰어난 산이며, 특히 신라 선덕여왕때 창건한 용문사와 높이 62m, 둘레 14m에 달하는 은행나무(천연기념물 제30호)가 있는 등 역사, 문화적 가치가 높은 점을 고려하여 선정, 경기도에서 네 번째로 높은 산으로 미지산이라는 이름으로 불리었는데 조선을 개국한 이태조가 등극하면서 `용문산\"이라 바꿔 부르게 되었다는 전설이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 254
+      },
+      {
+        "label": "초입능선",
+        "alt": 542
+      },
+      {
+        "label": "중간안부",
+        "alt": 840
+      },
+      {
+        "label": "정상",
+        "alt": 1157
+      },
+      {
+        "label": "하산기점",
+        "alt": 292
+      }
+    ],
+    "courses": [
+      {
+        "name": "용문산 대표 원점회귀 코스",
+        "distance": "9.4 km",
+        "duration": "5시간 06분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000484",
+    "mntnId": "20000484",
+    "name": "용화산",
+    "peak": "이야기가 있는 바위 전시장",
+    "location": "강원도 화천군 간동면ㆍ하남면, 춘천시 사북면",
+    "region": "강원",
+    "elevation": 877,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.4,
+    "temp": 6.7,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423748&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000484",
+    "summary": "파로호, 춘천호, 소양호 등과 연접해 있으며 산림과 기암괴석이 어우러져 경관이 아름다우며 조망이 좋은 점 등을 고려하여 선정, 성불사터가 있으며 광바위, 주전자바위, 바둑바위 등 갖가지 전설을 간직한 실물을 닮은 바위가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 192
+      },
+      {
+        "label": "초입능선",
+        "alt": 411
+      },
+      {
+        "label": "중간안부",
+        "alt": 637
+      },
+      {
+        "label": "정상",
+        "alt": 877
+      },
+      {
+        "label": "하산기점",
+        "alt": 220
+      }
+    ],
+    "courses": [
+      {
+        "name": "용화산 대표 원점회귀 코스",
+        "distance": "7.4 km",
+        "duration": "4시간 00분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000492",
+    "mntnId": "20000492",
+    "name": "운문산",
+    "peak": "숨겨진 비경을 들킬세라",
+    "location": "경상북도 청도군 운문면, 경상남도 밀양시 산내면",
+    "region": "경상",
+    "elevation": 1195,
+    "difficulty": "중급",
+    "duration": "5시간 18분",
+    "distance": 9.7,
+    "temp": 4.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423573&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000492",
+    "summary": "구연동(臼淵洞), 얼음골이라 부르는 동학(洞壑), 해바위(景岩) 등 천태만상의 기암괴석이 계곡과 어우러져 경관이 수려하고 군립공원으로 지정(1983년)된 점 등을 고려하여 선정, 보물 제835호 대웅전, 제678호 삼층석탑, 제193호 석등, 제316호 원응국사비, 제317호 석조여래좌상 등 각종 문화유적이 있는 운문사가 있음. 석남사 경내에 있는 4백년의 수령을 자랑하는 처진 소나무(반송 : 천연기념물 제180호)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 262
+      },
+      {
+        "label": "초입능선",
+        "alt": 560
+      },
+      {
+        "label": "중간안부",
+        "alt": 868
+      },
+      {
+        "label": "정상",
+        "alt": 1195
+      },
+      {
+        "label": "하산기점",
+        "alt": 301
+      }
+    ],
+    "courses": [
+      {
+        "name": "운문산 대표 원점회귀 코스",
+        "distance": "9.7 km",
+        "duration": "5시간 18분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000493",
+    "mntnId": "20000493",
+    "name": "운악산",
+    "peak": "구름을 뚫고 솟은 경기의 소금강",
+    "location": "경기도 가평군 하면, 포천시 화현면",
+    "region": "수도권",
+    "elevation": 934,
+    "difficulty": "중급",
+    "duration": "4시간 12분",
+    "distance": 7.8,
+    "temp": 6.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423574&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000493",
+    "summary": "주봉인 망경대를 둘러싼 경관이 경기 소금강이라고 불리울 만큼 뛰어난 점 등을 고려하여 선정, 천년고찰인 현등사 및 백년폭포, 오랑캐소, 눈썹바위, 코끼리바위, 망경대, 무우폭포, 큰골내치기암벽, 노채애기소 등 운악8경이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 205
+      },
+      {
+        "label": "초입능선",
+        "alt": 438
+      },
+      {
+        "label": "중간안부",
+        "alt": 678
+      },
+      {
+        "label": "정상",
+        "alt": 934
+      },
+      {
+        "label": "하산기점",
+        "alt": 235
+      }
+    ],
+    "courses": [
+      {
+        "name": "운악산 대표 원점회귀 코스",
+        "distance": "7.8 km",
+        "duration": "4시간 12분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000495",
+    "mntnId": "20000495",
+    "name": "운장산",
+    "peak": "금강과 만경강의 발원지",
+    "location": "전라북도 진안군 주천면ㆍ부귀면ㆍ정천면, 완주군 동상면",
+    "region": "전라",
+    "elevation": 1125,
+    "difficulty": "중급",
+    "duration": "5시간 00분",
+    "distance": 9.2,
+    "temp": 5.2,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424031&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000495",
+    "summary": "운일암(雲日岩), 반일암(半日岩)으로 유명한 대불천(大佛川) 계곡이 있으며, 물이 맑고 암벽과 숲으로 둘러싸여 경관이 아름답고 자연휴양림이 있는 점 등을 고려하여 선정, 북두칠성의 전설이 담겨있는 `칠성대\"와 조선시대 송익필의 전설이 얽혀 있는 `오성대\"가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 247
+      },
+      {
+        "label": "초입능선",
+        "alt": 527
+      },
+      {
+        "label": "중간안부",
+        "alt": 817
+      },
+      {
+        "label": "정상",
+        "alt": 1125
+      },
+      {
+        "label": "하산기점",
+        "alt": 284
+      }
+    ],
+    "courses": [
+      {
+        "name": "운장산 대표 원점회귀 코스",
+        "distance": "9.2 km",
+        "duration": "5시간 00분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000505",
+    "mntnId": "20000505",
+    "name": "월악산",
+    "peak": "병화가 미치지 않는 심산유곡",
+    "location": "충청북도 제천시 한수면, 덕산면",
+    "region": "충청",
+    "elevation": 1095,
+    "difficulty": "중급",
+    "duration": "4시간 54분",
+    "distance": 9.0,
+    "temp": 5.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424195&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000505",
+    "summary": "산세가 험준하고 기암이 어우러져 예로부터 신령스런 산으로 여겨졌으며 송계 8경과 용하 9곡이 있고 국립공원으로 지정(1984년)된 점 등을 고려하여 선정, 신라말 마의태자와 덕주공주가 마주보고 망국의 한을 달래고 있다는 미륵사지의 석불입상, 덕주사의 마애불 및 덕주산성 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 240
+      },
+      {
+        "label": "초입능선",
+        "alt": 513
+      },
+      {
+        "label": "중간안부",
+        "alt": 795
+      },
+      {
+        "label": "정상",
+        "alt": 1095
+      },
+      {
+        "label": "하산기점",
+        "alt": 276
+      }
+    ],
+    "courses": [
+      {
+        "name": "월악산 대표 원점회귀 코스",
+        "distance": "9.0 km",
+        "duration": "4시간 54분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000507",
+    "mntnId": "20000507",
+    "name": "월출산",
+    "peak": "웅장하고 섬세한 기암괴석 진열대",
+    "location": "전라남도 영암군 영암읍ㆍ군서면ㆍ학산면, 강진군 성전면",
+    "region": "전라",
+    "elevation": 810,
+    "difficulty": "중급",
+    "duration": "3시간 42분",
+    "distance": 6.9,
+    "temp": 7.1,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424349&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000507",
+    "summary": "경관이 아름다우며 난대림과 온대림이 혼생하여 생태적 가치가 크고 국립공원으로 지정(1988년)된 점 등을 고려하여 선정, 천황봉을 중심으로 무위사 극락보전(국보 제13호), 도갑사 해탈문(국보 제50호)가 있음. 구정봉 밑 용암사터 근처에는 우리나라에서 가장 높은 곳에 위치한 국보 제144호인 마애여래좌상이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 178
+      },
+      {
+        "label": "초입능선",
+        "alt": 380
+      },
+      {
+        "label": "중간안부",
+        "alt": 588
+      },
+      {
+        "label": "정상",
+        "alt": 810
+      },
+      {
+        "label": "하산기점",
+        "alt": 204
+      }
+    ],
+    "courses": [
+      {
+        "name": "월출산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 42분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000514",
+    "mntnId": "20000514",
+    "name": "유명산",
+    "peak": "기암괴석과 하늘을 덮는 수풀림의 조화",
+    "location": "경기도 가평군 설악면, 양평군 옥천면",
+    "region": "수도권",
+    "elevation": 864,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.3,
+    "temp": 6.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423882&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000514",
+    "summary": "능선이 완만하고 부드러우며, 수량이 풍부한 계곡과 기암괴석 및 울창한 숲이 어우러져 경관이 아름다운 점 등을 고려하여 선정, 신라 법흥왕 27년(540년)에 인도에서 불법을 우리나라에 들여온 마라가미 스님에게 법흥왕이 하사한 사찰인 현등사가 유명, 자연휴양림이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 190
+      },
+      {
+        "label": "초입능선",
+        "alt": 405
+      },
+      {
+        "label": "중간안부",
+        "alt": 628
+      },
+      {
+        "label": "정상",
+        "alt": 864
+      },
+      {
+        "label": "하산기점",
+        "alt": 218
+      }
+    ],
+    "courses": [
+      {
+        "name": "유명산 대표 원점회귀 코스",
+        "distance": "7.3 km",
+        "duration": "4시간 00분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000522",
+    "mntnId": "20000522",
+    "name": "응봉산",
+    "peak": "헤아릴수 없는 계곡 줄줄이 이어져",
+    "location": "강원도 삼척시 가곡면ㆍ원덕읍, 경상북도 울진군 북면",
+    "region": "강원",
+    "elevation": 999,
+    "difficulty": "중급",
+    "duration": "4시간 30분",
+    "distance": 8.3,
+    "temp": 6.0,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000020028023&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000522",
+    "summary": "아름다운 여러 계곡들을 끼고 있어 계곡탐험코스로 적합하며, 산림이 울창하고 천연노천온천인 덕구온천과 용소골의 폭포와 소가 많은 등 경관이 아름다운 점을 고려하여 선정, 울진조씨가 매사냥을 하다가 잃어버린 매를 이 산에서 찾고는 산 이름을 응봉이라 한 뒤 근처에 부모의 묘자리를 쓰자 집안이 번성하였다는 전설이 전해지고 있음. 정상에서 멀리 백암산, 통고산, 함백산, 태백산을 조망할 수 있는 곳으로 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 219
+      },
+      {
+        "label": "초입능선",
+        "alt": 468
+      },
+      {
+        "label": "중간안부",
+        "alt": 726
+      },
+      {
+        "label": "정상",
+        "alt": 999
+      },
+      {
+        "label": "하산기점",
+        "alt": 251
+      }
+    ],
+    "courses": [
+      {
+        "name": "응봉산 대표 원점회귀 코스",
+        "distance": "8.3 km",
+        "duration": "4시간 30분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000543",
+    "mntnId": "20000543",
+    "name": "장안산",
+    "peak": "장안산 정상",
+    "location": "전라북도 장수군 장수읍, 계남면",
+    "region": "전라",
+    "elevation": 1237,
+    "difficulty": "중급",
+    "duration": "5시간 24분",
+    "distance": 10.0,
+    "temp": 4.6,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423424&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000543",
+    "summary": "덕산계곡을 비롯한 크고 작은 계곡과 윗용소, 아랫용소 등 연못 및 기암괴석이 산림과 어우러져 군립공원(1986년)으로 지정된 점 등을 고려하여 선정, 산등에서 동쪽 능선으로 펼쳐진 광활한 갈대밭과 덕산용소계곡이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 272
+      },
+      {
+        "label": "초입능선",
+        "alt": 580
+      },
+      {
+        "label": "중간안부",
+        "alt": 899
+      },
+      {
+        "label": "정상",
+        "alt": 1237
+      },
+      {
+        "label": "하산기점",
+        "alt": 312
+      }
+    ],
+    "courses": [
+      {
+        "name": "장안산 대표 원점회귀 코스",
+        "distance": "10.0 km",
+        "duration": "5시간 24분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000545",
+    "mntnId": "20000545",
+    "name": "재약산",
+    "peak": "하늘거리는 억새 품에 나를 맡긴다",
+    "location": "경상남도 밀양시 단장면ㆍ산내면, 울산광역시 울주군 상북면",
+    "region": "경상",
+    "elevation": 1119,
+    "difficulty": "중급",
+    "duration": "5시간 00분",
+    "distance": 9.1,
+    "temp": 5.3,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424021&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000545",
+    "summary": "산세가 부드러우면서도 정상 일대에는 거대한 암벽을 갖추고 있어 경관이 아름다우며 우리나라에서 가장 넓은 억새밭인 사자평이 있는 점 등을 고려하여 선정, 삼복 더위에 얼음이 어는 천연기념물 제224호 얼음골이 있음. 신라 진덕여왕때 창건하고 서산대사가 의병을 모집한 곳인 표충사가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 246
+      },
+      {
+        "label": "초입능선",
+        "alt": 525
+      },
+      {
+        "label": "중간안부",
+        "alt": 813
+      },
+      {
+        "label": "정상",
+        "alt": 1119
+      },
+      {
+        "label": "하산기점",
+        "alt": 282
+      }
+    ],
+    "courses": [
+      {
+        "name": "재약산 대표 원점회귀 코스",
+        "distance": "9.1 km",
+        "duration": "5시간 00분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000548",
+    "mntnId": "20000548",
+    "name": "적상산",
+    "peak": "단풍이 아름다운 산",
+    "location": "전라북도 무주군 적상면",
+    "region": "전라",
+    "elevation": 1030,
+    "difficulty": "중급",
+    "duration": "4시간 36분",
+    "distance": 8.5,
+    "temp": 5.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423867&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000548",
+    "summary": "가을에 마치 온 산이 빨간 치마를 입은 여인네의 모습과 같다 하여 이름이 붙여질 정도로 경관이 뛰어나며 덕유산 국립공원구역인 점 등을 고려하여 선정, 고려 공민왕 23년(1374) 최영 장군이 탐라를 토벌한 후 귀경길에 이 곳을 지나다가 산의 형세가 요새로서 적지임을 알고 왕에게 건의하여 축성된 적상산성(사적 제146호)과 안국사 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 226
+      },
+      {
+        "label": "초입능선",
+        "alt": 483
+      },
+      {
+        "label": "중간안부",
+        "alt": 748
+      },
+      {
+        "label": "정상",
+        "alt": 1030
+      },
+      {
+        "label": "하산기점",
+        "alt": 259
+      }
+    ],
+    "courses": [
+      {
+        "name": "적상산 대표 원점회귀 코스",
+        "distance": "8.5 km",
+        "duration": "4시간 36분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000553",
+    "mntnId": "20000553",
+    "name": "점봉산",
+    "peak": "원시림과 계곡이 조화롭게 어우러진 산",
+    "location": "강원도 양양군 서면, 인제군 기린면ㆍ인제읍",
+    "region": "강원",
+    "elevation": 1426,
+    "difficulty": "상급",
+    "duration": "6시간 06분",
+    "distance": 11.8,
+    "temp": 3.4,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424022&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000553",
+    "summary": "원시림이 울창하고 모데미풀 등이 자생하는 등 생태적 가치가 커 유네스코에서 생물권보존구역으로 지정하고, 산림유전자원보호림으로 관리되고 있는 점 등을 고려하여 선정. 특히 제1회 아름다운 숲 전국대회에서 보전되어야 할 숲으로 선정. 12담 구곡으로 불리는 오색약수터 및 주전골 성국사터에 있는 보물 제497호인 양양 오색리 삼층석탑이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 313
+      },
+      {
+        "label": "초입능선",
+        "alt": 669
+      },
+      {
+        "label": "중간안부",
+        "alt": 1036
+      },
+      {
+        "label": "정상",
+        "alt": 1426
+      },
+      {
+        "label": "하산기점",
+        "alt": 359
+      }
+    ],
+    "courses": [
+      {
+        "name": "점봉산 대표 원점회귀 코스",
+        "distance": "11.8 km",
+        "duration": "6시간 06분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000559",
+    "mntnId": "20000559",
+    "name": "조계산",
+    "peak": "산세가 부드러운 산",
+    "location": "전라남도 순천시 승주읍ㆍ송광면",
+    "region": "전라",
+    "elevation": 887,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.5,
+    "temp": 6.7,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424332&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000559",
+    "summary": "예로부터 소강남(小江南)이라 부른 명산으로 깊은 계곡과 울창한 숲, 폭포, 약수 등 자연경관이 아름답고, 불교 사적지가 많으며, 도립공원으로 지정(1979년)된 점 등을 고려하여 선정, 목조삼존불감(국보 제42호), 고려고종제서(高麗高宗制書 : 국보 제43호), 송광사국사전(국보 제56호) 등 많은 국보를 보유한 송광사와 곱향나무(천연기념물 제88호)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 195
+      },
+      {
+        "label": "초입능선",
+        "alt": 416
+      },
+      {
+        "label": "중간안부",
+        "alt": 644
+      },
+      {
+        "label": "정상",
+        "alt": 887
+      },
+      {
+        "label": "하산기점",
+        "alt": 224
+      }
+    ],
+    "courses": [
+      {
+        "name": "조계산 대표 원점회귀 코스",
+        "distance": "7.5 km",
+        "duration": "4시간 00분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000573",
+    "mntnId": "20000573",
+    "name": "주왕산",
+    "peak": "후주천왕의 은둔지",
+    "location": "경상북도 청송군 청송읍ㆍ부동면, 영덕군 지품면ㆍ달산면",
+    "region": "경상",
+    "elevation": 722,
+    "difficulty": "초급",
+    "duration": "3시간 36분",
+    "distance": 6.9,
+    "temp": 7.7,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423561&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000573",
+    "summary": "석병산으로 불리울 만큼 기암괴봉과 석벽이 병풍처럼 둘러서 경관이 아름다우며 국립공원으로 지정(1976년)된 점 등을 고려하여 선정, 대전사(大典寺), 주왕암이 있음. 주왕굴을 중심으로 남아있는 자하성의 잔해는 주왕과 고려군의 싸움의 전설이 깃들여 있는 곳으로 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 158
+      },
+      {
+        "label": "초입능선",
+        "alt": 338
+      },
+      {
+        "label": "중간안부",
+        "alt": 524
+      },
+      {
+        "label": "정상",
+        "alt": 722
+      },
+      {
+        "label": "하산기점",
+        "alt": 181
+      }
+    ],
+    "courses": [
+      {
+        "name": "주왕산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 36분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000575",
+    "mntnId": "20000575",
+    "name": "주흘산",
+    "peak": "삼각산과 다툴 만큼 빼어난 명산",
+    "location": "경상북도 문경시 문경읍",
+    "region": "경상",
+    "elevation": 1108,
+    "difficulty": "중급",
+    "duration": "4시간 54분",
+    "distance": 9.1,
+    "temp": 5.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423559&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000575",
+    "summary": "경상북도 문경시 문경읍에 위치한 대한민국 100대 명산.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 243
+      },
+      {
+        "label": "초입능선",
+        "alt": 519
+      },
+      {
+        "label": "중간안부",
+        "alt": 805
+      },
+      {
+        "label": "정상",
+        "alt": 1108
+      },
+      {
+        "label": "하산기점",
+        "alt": 279
+      }
+    ],
+    "courses": [
+      {
+        "name": "주흘산 대표 원점회귀 코스",
+        "distance": "9.1 km",
+        "duration": "4시간 54분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000946",
+    "mntnId": "20000946",
+    "name": "지리산",
+    "peak": "백두의 끝, 역사의 피와 눈물이 함께 묻혀있는 이상향",
+    "location": "전라북도 남원시, 전라남도 구례군, 경상남도 하동군ㆍ산청군ㆍ함양군",
+    "region": "전라",
+    "elevation": 1915,
+    "difficulty": "상급",
+    "duration": "8시간 36분",
+    "distance": 16.6,
+    "temp": 0.5,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423712&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000946",
+    "summary": "신라 5악중 남악으로 남한 내륙의 최고봉인 천왕봉(1,915.4m)을 주봉으로 노고단(1,507m), 반야봉(1,731.8m) 등 동서로 100여리의 거대한 산악군을 이뤄 \"지리산 12동천\"을 형성하는 등 경관이 뛰어나고 우리나라 최대의 자연생태계 보고이며 국립공원 제1호로 지정(1967년)된 점 등을 고려하여 선정, 어리석은 사람이 머물면 지혜로운 사람으로 달라진다고 한데서 산이름이 유래.화엄사, 천은사, 연곡사, 쌍계사 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 421
+      },
+      {
+        "label": "초입능선",
+        "alt": 899
+      },
+      {
+        "label": "중간안부",
+        "alt": 1392
+      },
+      {
+        "label": "정상",
+        "alt": 1915
+      },
+      {
+        "label": "하산기점",
+        "alt": 484
+      }
+    ],
+    "courses": [
+      {
+        "name": "지리산 대표 원점회귀 코스",
+        "distance": "16.6 km",
+        "duration": "8시간 36분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20001322",
+    "mntnId": "20001322",
+    "name": "지리산",
+    "peak": "경상남도 통영시 사량면(蛇梁面)에 있는 산",
+    "location": "경상남도 통영시 사량면",
+    "region": "경상",
+    "elevation": 399,
+    "difficulty": "초급",
+    "duration": "3시간 00분",
+    "distance": 5.6,
+    "temp": 9.6,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423870&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20001322",
+    "summary": "한려수도의 빼어난 경관과 조화를 이루고 특히 불모산, 가마봉, 향봉, 옥녀봉 등 산 정상부의 바위산이 기암괴석을 형성하고 조망이 좋은 점 등을 고려하여 선정,\"지리산이 바라 보이는 산\"이란 뜻에서 산이름이 유래하였으며, 현지에서는 지리산이라고도 불리워지고 있음. 다도해의 섬을 조망할 수 있으며 기묘한 바위 능선이 특히 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 87
+      },
+      {
+        "label": "초입능선",
+        "alt": 186
+      },
+      {
+        "label": "중간안부",
+        "alt": 289
+      },
+      {
+        "label": "정상",
+        "alt": 399
+      },
+      {
+        "label": "하산기점",
+        "alt": 100
+      }
+    ],
+    "courses": [
+      {
+        "name": "지리산 대표 원점회귀 코스",
+        "distance": "5.6 km",
+        "duration": "3시간 00분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000591",
+    "mntnId": "20000591",
+    "name": "천관산",
+    "peak": "하늘을 찌르는 듯한 산",
+    "location": "전라남도 장흥군 관산읍, 대덕읍",
+    "region": "전라",
+    "elevation": 724,
+    "difficulty": "초급",
+    "duration": "3시간 36분",
+    "distance": 6.9,
+    "temp": 7.7,
+    "featured": false,
+    "themes": [
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424338&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000591",
+    "summary": "호남의 5대 명산으로 꼽을 만큼 경관이 아름다우며 조망이 좋고 도립공원으로 지정(1998년)된 점 등을 고려하여 선정, 신라시대에 세워진 천관사와 동백숲이 유명하고, 자연휴양림이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 159
+      },
+      {
+        "label": "초입능선",
+        "alt": 339
+      },
+      {
+        "label": "중간안부",
+        "alt": 526
+      },
+      {
+        "label": "정상",
+        "alt": 724
+      },
+      {
+        "label": "하산기점",
+        "alt": 182
+      }
+    ],
+    "courses": [
+      {
+        "name": "천관산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 36분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000597",
+    "mntnId": "20000597",
+    "name": "천마산",
+    "peak": "스키장으로, 청소년 심신수련장으로",
+    "location": "경기도 남양주시 오남읍, 화도읍",
+    "region": "수도권",
+    "elevation": 810,
+    "difficulty": "중급",
+    "duration": "3시간 42분",
+    "distance": 6.9,
+    "temp": 7.1,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423739&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000597",
+    "summary": "산꼭대기를 중심으로 능선이 사방에 뻗어있어 어느 지점에서나 정상을 볼수 있는 특이한 산세와 식물상이 풍부하여 식물관찰 산행지로 이름나 있는 점 등을 고려하여 선정, 산 남쪽에 천마산스키장이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 178
+      },
+      {
+        "label": "초입능선",
+        "alt": 380
+      },
+      {
+        "label": "중간안부",
+        "alt": 588
+      },
+      {
+        "label": "정상",
+        "alt": 810
+      },
+      {
+        "label": "하산기점",
+        "alt": 204
+      }
+    ],
+    "courses": [
+      {
+        "name": "천마산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 42분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000601",
+    "mntnId": "20000601",
+    "name": "천성산",
+    "peak": "기암괴석이 조각한 금강산의 축소판",
+    "location": "경상남도 양산시 하북면, 상북면, 웅상읍",
+    "region": "경상",
+    "elevation": 920,
+    "difficulty": "중급",
+    "duration": "4시간 12분",
+    "distance": 7.7,
+    "temp": 6.5,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424339&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000601",
+    "summary": "금강산의 축소판이라고 불릴 정도로 경관이 뛰어나고, 특히 산정상부에 드넓은 초원과 산지습지가 발달하여 끈끈이주걱 등 희귀식물과 수서곤충이 서식하는 등 생태적 가치가 높은 점을 고려하여 선정, 봄에는 진달래와 철쭉, 가을에는 능선의 억새가 장관을 이루며, 원효대사가 창건했다는 내원사가 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 202
+      },
+      {
+        "label": "초입능선",
+        "alt": 431
+      },
+      {
+        "label": "중간안부",
+        "alt": 668
+      },
+      {
+        "label": "정상",
+        "alt": 920
+      },
+      {
+        "label": "하산기점",
+        "alt": 232
+      }
+    ],
+    "courses": [
+      {
+        "name": "천성산 대표 원점회귀 코스",
+        "distance": "7.7 km",
+        "duration": "4시간 12분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000606",
+    "mntnId": "20000606",
+    "name": "천태산",
+    "peak": "홍건적의 난을 평정한 산",
+    "location": "충청북도 영동군 양산면, 충청남도 금산면 제원면",
+    "region": "충청",
+    "elevation": 714,
+    "difficulty": "초급",
+    "duration": "3시간 36분",
+    "distance": 6.9,
+    "temp": 7.7,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424340&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000606",
+    "summary": "충북의 설악산으로 불려질 만큼 경관이 아름다운 점 등을 고려하여 선정, 고려시대 대각국사 의천이 창건한 영국사와 수령이 약 500년 된 은행나무(천연기념물 제223호), 3층석탑(보물 제533호), 원각국사비(보물 제534호) 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 157
+      },
+      {
+        "label": "초입능선",
+        "alt": 335
+      },
+      {
+        "label": "중간안부",
+        "alt": 519
+      },
+      {
+        "label": "정상",
+        "alt": 714
+      },
+      {
+        "label": "하산기점",
+        "alt": 180
+      }
+    ],
+    "courses": [
+      {
+        "name": "천태산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 36분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000613",
+    "mntnId": "20000613",
+    "name": "청량산",
+    "peak": "아름다운 관광자원의 보고",
+    "location": "경상북도 봉화군 명호면",
+    "region": "경상",
+    "elevation": 869,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.3,
+    "temp": 6.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424341&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000613",
+    "summary": "산세는 크지 않으나 연이어 솟는 바위 봉우리와 기암절벽이 어우러져 예로부터 소금강으로 꼽힐 만큼 산세가 수려하고, 도립공원으로 지정(1982년)된 점 등을 고려하여 선정, 원효대사가 창건한 유리보전, 신라시대의외청량사, 최치원의 유적지인 고운대와 독서당, 공민왕이 홍건적의 난을 피해 은신한 오마대(五馬臺)와 청량산성, 김생이 글씨를 공부하던 김생굴, 퇴계 이황이 수도하며 성리학을 집대성한 오산당(청량정사) 등 역사적 유적지로 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 191
+      },
+      {
+        "label": "초입능선",
+        "alt": 407
+      },
+      {
+        "label": "중간안부",
+        "alt": 631
+      },
+      {
+        "label": "정상",
+        "alt": 869
+      },
+      {
+        "label": "하산기점",
+        "alt": 219
+      }
+    ],
+    "courses": [
+      {
+        "name": "청량산 대표 원점회귀 코스",
+        "distance": "7.3 km",
+        "duration": "4시간 00분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000622",
+    "mntnId": "20000622",
+    "name": "추월산",
+    "peak": "마르지 않는 약수터를 품은 산",
+    "location": "전라남도 담양군 용면, 전라북도 순창군 복흥면",
+    "region": "전라",
+    "elevation": 731,
+    "difficulty": "초급",
+    "duration": "3시간 42분",
+    "distance": 6.9,
+    "temp": 7.6,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424027&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000622",
+    "summary": "울창한 산림과 담양호가 어우려져 경관이 아름다우며 추월난이 자생하는 점 등을 고려하여 선정, 산 정상에서 65m 정도 아래 지점에 있는 보리암(菩提庵)과 전라북도 순창을 경계로 한 산록에 있는 용추사가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 160
+      },
+      {
+        "label": "초입능선",
+        "alt": 342
+      },
+      {
+        "label": "중간안부",
+        "alt": 531
+      },
+      {
+        "label": "정상",
+        "alt": 731
+      },
+      {
+        "label": "하산기점",
+        "alt": 184
+      }
+    ],
+    "courses": [
+      {
+        "name": "추월산 대표 원점회귀 코스",
+        "distance": "6.9 km",
+        "duration": "3시간 42분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000623",
+    "mntnId": "20000623",
+    "name": "축령산",
+    "peak": "남이장이 심신을 닦던 남이 바위",
+    "location": "경기도 남양주시 수동면, 가평군 상면",
+    "region": "수도권",
+    "elevation": 887,
+    "difficulty": "중급",
+    "duration": "4시간 00분",
+    "distance": 7.5,
+    "temp": 6.7,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423568&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000623",
+    "summary": "소나무와 잣나무 장령림이 울창한 숲을 이루고 단애가 형성되어 있으며, 산 정상에서 북으로는 운악산, 명지산, 화악산이 보이고, 동남쪽으로 청평호가 보이는 등 조망이 뛰어난 점을 고려하여 선정, 가평 7경의 하나인 축령백림과 남이장군의 전설이 깃든 남이바위, 수리바위 축령백림 등이 유명. 자연휴양림이 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 195
+      },
+      {
+        "label": "초입능선",
+        "alt": 416
+      },
+      {
+        "label": "중간안부",
+        "alt": 644
+      },
+      {
+        "label": "정상",
+        "alt": 887
+      },
+      {
+        "label": "하산기점",
+        "alt": 224
+      }
+    ],
+    "courses": [
+      {
+        "name": "축령산 대표 원점회귀 코스",
+        "distance": "7.5 km",
+        "duration": "4시간 00분",
+        "note": "수도권 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000628",
+    "mntnId": "20000628",
+    "name": "치악산",
+    "peak": "골골마다 절의와 은사가 굽이치네",
+    "location": "강원도 원주시, 횡성군, 영월군",
+    "region": "강원",
+    "elevation": 1282,
+    "difficulty": "중급",
+    "duration": "5시간 36분",
+    "distance": 10.3,
+    "temp": 4.3,
+    "featured": false,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423430&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000628",
+    "summary": "주봉인 비로봉을 중심으로 남대봉 (1,180m)과 매화산(1,083.1m) 등 1천여 미터의 고봉들이 연이어 있어 경관이 아름다우며 곳곳에 산성과 사찰, 사적지들이 널리 산재해 있고 국립공원으로 지정(1984년)된 점 등을 고려하여 선정, 구룡계곡, 부곡계곡, 금대계곡 등과 신선대, 구룡소, 세렴폭포, 상원사 등이 있음. 사계절별로 봄 진달래와 철쭉, 여름 구룡사의 울창한 숲과 깨끗한 물, 가을의 단풍, 겨울 설경이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 282
+      },
+      {
+        "label": "초입능선",
+        "alt": 602
+      },
+      {
+        "label": "중간안부",
+        "alt": 932
+      },
+      {
+        "label": "정상",
+        "alt": 1282
+      },
+      {
+        "label": "하산기점",
+        "alt": 324
+      }
+    ],
+    "courses": [
+      {
+        "name": "치악산 대표 원점회귀 코스",
+        "distance": "10.3 km",
+        "duration": "5시간 36분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000629",
+    "mntnId": "20000629",
+    "name": "칠갑산",
+    "peak": "손 대지 않은 자연 그대로의 산",
+    "location": "충청남도 청양군 대치면, 정산면, 장평면",
+    "region": "충청",
+    "elevation": 559,
+    "difficulty": "초급",
+    "duration": "3시간 18분",
+    "distance": 6.2,
+    "temp": 8.6,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423431&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000629",
+    "summary": "백운동 계곡 등 경관이 아름다우며 도립공원으로 지정(1973년)된 점 등을 고려하여 선정, 계곡은 깊고 급하며 지천과 계곡을 싸고 돌아 7곳에 명당이 생겼다는 데서 산이름이 유래. 신라 문성왕 때 보조(普照) 승려가 창건한 장곡사(長谷寺)에 있는 철조약사여래좌상(보물 제174호) 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 122
+      },
+      {
+        "label": "초입능선",
+        "alt": 261
+      },
+      {
+        "label": "중간안부",
+        "alt": 406
+      },
+      {
+        "label": "정상",
+        "alt": 559
+      },
+      {
+        "label": "하산기점",
+        "alt": 140
+      }
+    ],
+    "courses": [
+      {
+        "name": "칠갑산 대표 원점회귀 코스",
+        "distance": "6.2 km",
+        "duration": "3시간 18분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000638",
+    "mntnId": "20000638",
+    "name": "태백산",
+    "peak": "단군제 올리는 신성한 산",
+    "location": "강원도 태백시, 경상북도 봉화군 석포면",
+    "region": "강원",
+    "elevation": 1566,
+    "difficulty": "상급",
+    "duration": "6시간 48분",
+    "distance": 13.2,
+    "temp": 2.6,
+    "featured": false,
+    "themes": [
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424190&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000638",
+    "summary": "예로부터 삼한의 명산이라 불리웠으며 산 정상에는 고산 식물이 자생하고 겨울 흰 눈으로 덮인 주목군락의 설경 등 경관이 뛰어나며 도립공원으로 지정(1989년)된 점 등을 고려하여 선정, 삼국사기에 따르면 산 정상에 있는 천제단에서 왕이 친히 천제를 올렸다는 기록이 있음. 망경사, 백단사 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 344
+      },
+      {
+        "label": "초입능선",
+        "alt": 735
+      },
+      {
+        "label": "중간안부",
+        "alt": 1138
+      },
+      {
+        "label": "정상",
+        "alt": 1566
+      },
+      {
+        "label": "하산기점",
+        "alt": 395
+      }
+    ],
+    "courses": [
+      {
+        "name": "태백산 대표 원점회귀 코스",
+        "distance": "13.2 km",
+        "duration": "6시간 48분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000803",
+    "mntnId": "20000803",
+    "name": "태화산",
+    "peak": "태화산성에서 영월읍을 두루 굽어보니",
+    "location": "강원도 영월군 영월읍, 충청북도 단양군 영춘면",
+    "region": "강원",
+    "elevation": 1027,
+    "difficulty": "중급",
+    "duration": "4시간 36분",
+    "distance": 8.5,
+    "temp": 5.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423525&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000803",
+    "summary": "경관이 아름답고 고구려 시대에 쌓았던 토성인 태화산성 등 역사적 유적이 있고, 고씨동굴(高氏洞窟 : 천연기념물 제219호) 등이 소재하고 있는 점 등을 고려하여 선정",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 225
+      },
+      {
+        "label": "초입능선",
+        "alt": 481
+      },
+      {
+        "label": "중간안부",
+        "alt": 746
+      },
+      {
+        "label": "정상",
+        "alt": 1027
+      },
+      {
+        "label": "하산기점",
+        "alt": 258
+      }
+    ],
+    "courses": [
+      {
+        "name": "태화산 대표 원점회귀 코스",
+        "distance": "8.5 km",
+        "duration": "4시간 36분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000651",
+    "mntnId": "20000651",
+    "name": "팔공산",
+    "peak": "작은 국보급 문화재 전시장",
+    "location": "경상북도 군위군 부계면, 영천시 신녕면, 대구광역시 동구",
+    "region": "경상",
+    "elevation": 1192,
+    "difficulty": "중급",
+    "duration": "5시간 18분",
+    "distance": 9.7,
+    "temp": 4.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423570&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000651",
+    "summary": "비로봉(毘盧峰)을 중심으로 하여 동서로 16km에 걸친 능선 경관이 아름다우며 대도시 근교에서는 가장 높은 산으로 도시민에게 휴식처를 제공하고 도립공원으로 지정(1980년)된 점 등을 고려하여 선정, 동화사(桐華寺), 은해사(銀海寺), 부인사(符仁寺), 송림사(松林寺), 관암사(冠岩寺) 등 불교문화의 성지로 유명.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 262
+      },
+      {
+        "label": "초입능선",
+        "alt": 559
+      },
+      {
+        "label": "중간안부",
+        "alt": 866
+      },
+      {
+        "label": "정상",
+        "alt": 1192
+      },
+      {
+        "label": "하산기점",
+        "alt": 301
+      }
+    ],
+    "courses": [
+      {
+        "name": "팔공산 대표 원점회귀 코스",
+        "distance": "9.7 km",
+        "duration": "5시간 18분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000652",
+    "mntnId": "20000652",
+    "name": "팔봉산",
+    "peak": "산세와 암릉에 두 번 놀라는 산",
+    "location": "강원도 홍천군 서면 팔봉리",
+    "region": "강원",
+    "elevation": 328,
+    "difficulty": "초급",
+    "duration": "2시간 54분",
+    "distance": 5.3,
+    "temp": 10.0,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424192&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000652",
+    "summary": "산은 나지막하고 규모도 작으나 여덟개의 바위봉이 팔짱 낀 8형제처럼 이여져 있고 홍천강과 연접하여 경관이 아름다운 점 등을 고려하여 선정, 국민관광지로 지정되어 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 80
+      },
+      {
+        "label": "초입능선",
+        "alt": 159
+      },
+      {
+        "label": "중간안부",
+        "alt": 241
+      },
+      {
+        "label": "정상",
+        "alt": 328
+      },
+      {
+        "label": "하산기점",
+        "alt": 92
+      }
+    ],
+    "courses": [
+      {
+        "name": "팔봉산 대표 원점회귀 코스",
+        "distance": "5.3 km",
+        "duration": "2시간 54분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000654",
+    "mntnId": "20000654",
+    "name": "팔영산",
+    "peak": "대마도를 조망하는 천리안",
+    "location": "전남 고흥군 영남면 우천리",
+    "region": "전라",
+    "elevation": 606,
+    "difficulty": "초급",
+    "duration": "3시간 24분",
+    "distance": 6.4,
+    "temp": 8.4,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423434&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000654",
+    "summary": "여덟개의 암봉으로 이루어진 산세가 험준하고 기암괴석이 많으며 조망이 좋고 도립공원으로 지정(1998년)된 점 등을 고려하여 선정, 예전에 화엄사, 송광사, 대흥사와 함께 호남 4대 사찰로 꼽히던 능가사가 있음. 신선대, 강산폭포 및 자연휴양림이 있음. 정상에서 대마도까지 보일 정도로 조망이 좋음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 133
+      },
+      {
+        "label": "초입능선",
+        "alt": 284
+      },
+      {
+        "label": "중간안부",
+        "alt": 440
+      },
+      {
+        "label": "정상",
+        "alt": 606
+      },
+      {
+        "label": "하산기점",
+        "alt": 152
+      }
+    ],
+    "courses": [
+      {
+        "name": "팔영산 대표 원점회귀 코스",
+        "distance": "6.4 km",
+        "duration": "3시간 24분",
+        "note": "전라 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기"
+    ]
+  },
+  {
+    "id": "mntn_20000661",
+    "mntnId": "20000661",
+    "name": "한라산",
+    "peak": "화산이 잉태한 남한 최고(最高)의 영산",
+    "location": "제주도 제주시, 서귀포시",
+    "region": "제주",
+    "elevation": 1947,
+    "difficulty": "상급",
+    "duration": "8시간 42분",
+    "distance": 17.0,
+    "temp": 0.3,
+    "featured": true,
+    "themes": [
+      "설산",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423745&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000661",
+    "summary": "남한에서 가장 높은 우리나라 3대 영산의 하나로 산마루에는 분화구인 백록담이 있고 1,800여종의 식물과 울창한 자연림 등 고산식물의 보고이며 국립공원으로 지정(1970년)된 점 등을 고려하여 선정, 남한의 최고봉으로서 백록담, 탐라계곡, 안덕계곡, 왕관릉, 성판암, 천지연 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 428
+      },
+      {
+        "label": "초입능선",
+        "alt": 914
+      },
+      {
+        "label": "중간안부",
+        "alt": 1415
+      },
+      {
+        "label": "정상",
+        "alt": 1947
+      },
+      {
+        "label": "하산기점",
+        "alt": 492
+      }
+    ],
+    "courses": [
+      {
+        "name": "한라산 대표 원점회귀 코스",
+        "distance": "17.0 km",
+        "duration": "8시간 42분",
+        "note": "제주 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000679",
+    "mntnId": "20000679",
+    "name": "화악산",
+    "peak": "강원도와 경기도를 가르는 경기도 제 1 고봉",
+    "location": "경기도 가평군 북면, 강원도 화천군 사내면",
+    "region": "강원",
+    "elevation": 1468,
+    "difficulty": "상급",
+    "duration": "6시간 18분",
+    "distance": 12.2,
+    "temp": 3.2,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "일출 명소",
+      "설산"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423984&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000679",
+    "summary": "경기 제１의 고봉으로 애기봉을 거쳐 수덕산까지 약 10㎞의 능선 경관이 뛰어나며 시계가 거의１백㎞에 달하는 등 조망이 좋은 점 등을 고려하여 선정, 집다리골 자연휴양림이 있으며, 정상에서 중서부지역 대부분의 산을 조망할 수 있음",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 322
+      },
+      {
+        "label": "초입능선",
+        "alt": 688
+      },
+      {
+        "label": "중간안부",
+        "alt": 1066
+      },
+      {
+        "label": "정상",
+        "alt": 1468
+      },
+      {
+        "label": "하산기점",
+        "alt": 370
+      }
+    ],
+    "courses": [
+      {
+        "name": "화악산 대표 원점회귀 코스",
+        "distance": "12.2 km",
+        "duration": "6시간 18분",
+        "note": "강원 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴 1쌍",
+      "헤드랜턴 & 보조배터리",
+      "보온 미드레이어"
+    ]
+  },
+  {
+    "id": "mntn_20000681",
+    "mntnId": "20000681",
+    "name": "화왕산",
+    "peak": "봄에는 철쭉 화원, 가을에는 억새꽃밭",
+    "location": "경상남도 창녕군 창녕읍 옥천리 일대",
+    "region": "경상",
+    "elevation": 757,
+    "difficulty": "중급",
+    "duration": "3시간 30분",
+    "distance": 6.5,
+    "temp": 7.5,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423719&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000681",
+    "summary": "억새밭과 진달래 군락 등 경관이 아름다우며 화왕산성, 목마산성 등이 있고 군립공원인 점 등을 고려하여 선정, 해마다 정월대보름이 되면 정상 일대의 억새평전에서 달맞이 행사가 열림. 정상에 화산활동으로 생긴 분화구 못(용지)이 3개 있음. 송현동 고분군 및 석불좌상, 대웅전 등 4점의 보물이 있는 관룡사 등이 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 166
+      },
+      {
+        "label": "초입능선",
+        "alt": 355
+      },
+      {
+        "label": "중간안부",
+        "alt": 550
+      },
+      {
+        "label": "정상",
+        "alt": 757
+      },
+      {
+        "label": "하산기점",
+        "alt": 190
+      }
+    ],
+    "courses": [
+      {
+        "name": "화왕산 대표 원점회귀 코스",
+        "distance": "6.5 km",
+        "duration": "3시간 30분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000684",
+    "mntnId": "20000684",
+    "name": "황매산",
+    "peak": "목장길 따라 가는 세 봉우리",
+    "location": "경상남도 합천군 대병면, 가회면, 산청군 차황면.",
+    "region": "경상",
+    "elevation": 1113,
+    "difficulty": "중급",
+    "duration": "5시간 00분",
+    "distance": 9.1,
+    "temp": 5.3,
+    "featured": false,
+    "themes": [
+      "암릉 산행",
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424014&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000684",
+    "summary": "화강암 기암괴석과 소나무, 철쭉, 활엽수림이 어우러져 경관이 아름다운 점 등을 고려하여 선정, 합천호 푸른물에 하봉, 중봉, 상봉의 산 그림자가 잠기면 세송이 매화꽃이 물에 잠긴 것 같다고 하여 수중매라는 별칭으로도 불림. 산 아래의 황매평전에는 목장지대와 고산 철쭉 자생지가 있으며, 통일신라시대의 고찰인 염암사지(사적131호)가 유명",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 244
+      },
+      {
+        "label": "초입능선",
+        "alt": 522
+      },
+      {
+        "label": "중간안부",
+        "alt": 808
+      },
+      {
+        "label": "정상",
+        "alt": 1113
+      },
+      {
+        "label": "하산기점",
+        "alt": 280
+      }
+    ],
+    "courses": [
+      {
+        "name": "황매산 대표 원점회귀 코스",
+        "distance": "9.1 km",
+        "duration": "5시간 00분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000686",
+    "mntnId": "20000686",
+    "name": "황석산",
+    "peak": "썩은 갈치 다 모이는 오지의 산",
+    "location": "경상남도 함양군",
+    "region": "경상",
+    "elevation": 1192,
+    "difficulty": "중급",
+    "duration": "5시간 18분",
+    "distance": 9.7,
+    "temp": 4.8,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424323&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000686",
+    "summary": "거망에서 황석으로 이어지는 능선에 있는 광활한 억새밭 등 경관이 아름답고 황석산성 등 역사적 유적이 있는 점 등을 고려하여 선정, 정유재란 당시 왜군에게 마지막까지 항거하던 사람들이 성이 무너지자 죽음을 당하고 부녀자들은 천길 절벽에서 몸을 날려 지금껏 황석산 북쪽 바위 벼랑이 핏빛이라는 전설이 있는 황석산성이 있음.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 262
+      },
+      {
+        "label": "초입능선",
+        "alt": 559
+      },
+      {
+        "label": "중간안부",
+        "alt": 866
+      },
+      {
+        "label": "정상",
+        "alt": 1192
+      },
+      {
+        "label": "하산기점",
+        "alt": 301
+      }
+    ],
+    "courses": [
+      {
+        "name": "황석산 대표 원점회귀 코스",
+        "distance": "9.7 km",
+        "duration": "5시간 18분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000687",
+    "mntnId": "20000687",
+    "name": "황악산",
+    "peak": "학이 먼저 알아 본 국민 관광지",
+    "location": "경상북도 김천시 대항면 운수리",
+    "region": "경상",
+    "elevation": 1111,
+    "difficulty": "중급",
+    "duration": "4시간 54분",
+    "distance": 9.1,
+    "temp": 5.3,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423857&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000687",
+    "summary": "전체적인 산세는 특징 없이 완만한 편이나 산림이 울창하고 산 동쪽으로 흘러내리는 계곡은 곳곳에 폭포와 소를 이뤄 계곡미가 아름다운 점 등을 고려하여 선정, 특히 직지사 서쪽 200m 지점에 있는 천룡대부터 펼쳐지는 능여계곡은 대표적인 계곡으로 봄철에는 진달래, 벚꽃, 산목련이 유명.",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 244
+      },
+      {
+        "label": "초입능선",
+        "alt": 521
+      },
+      {
+        "label": "중간안부",
+        "alt": 807
+      },
+      {
+        "label": "정상",
+        "alt": 1111
+      },
+      {
+        "label": "하산기점",
+        "alt": 280
+      }
+    ],
+    "courses": [
+      {
+        "name": "황악산 대표 원점회귀 코스",
+        "distance": "9.1 km",
+        "duration": "4시간 54분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000688",
+    "mntnId": "20000688",
+    "name": "황장산",
+    "peak": "옛 대궐 지었던 황장목 주산지",
+    "location": "경상북도 문경시 동로면",
+    "region": "경상",
+    "elevation": 1078,
+    "difficulty": "중급",
+    "duration": "4시간 48분",
+    "distance": 8.8,
+    "temp": 5.5,
+    "featured": false,
+    "themes": [
+      "숲길 힐링"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000423720&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000688",
+    "summary": "울창한 산림이 암벽과 어우러져 경관이 아름다우며 황장목이 유명하고 조선시대 봉산 표지석이 있는 등 경관 및 산림문화적 측면을 고려하여 선정, 동국여지승람, 대동지지, 예천군 읍지 등에는 작성산으로 표기",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 237
+      },
+      {
+        "label": "초입능선",
+        "alt": 506
+      },
+      {
+        "label": "중간안부",
+        "alt": 783
+      },
+      {
+        "label": "정상",
+        "alt": 1078
+      },
+      {
+        "label": "하산기점",
+        "alt": 272
+      }
+    ],
+    "courses": [
+      {
+        "name": "황장산 대표 원점회귀 코스",
+        "distance": "8.8 km",
+        "duration": "4시간 48분",
+        "note": "경상 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
+  },
+  {
+    "id": "mntn_20000699",
+    "mntnId": "20000699",
+    "name": "희양산",
+    "peak": "설악산 울산바위에 필적할 거대한 바위산",
+    "location": "경상북도 문경시 가은읍, 충청북도 괴산군 연풍면,",
+    "region": "충청",
+    "elevation": 996,
+    "difficulty": "중급",
+    "duration": "4시간 30분",
+    "distance": 8.3,
+    "temp": 6.0,
+    "featured": false,
+    "themes": [
+      "암릉 산행"
+    ],
+    "image": "https://www.forest.go.kr/kfsweb/cmm/fms/getImage.do?atchFileId=FILE_000000000424015&fileSn=1",
+    "fallbackImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80",
+    "detailUrl": "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&orgId=fon&mntnId=20000699",
+    "summary": "산 전체가 하나의 바위처럼 보이고 바위 낭떠러지들이 하얗게 드러나 있어 주변의 산에서뿐만 아니라 먼 산에서도 쉽게 알아볼 수 있으며 기암괴석과 풍부한 수량이 어우러진 백운곡 등 경관이 수려하고 마애본좌상 등 역사유적이 있는 점 등을 고려하여 선정",
+    "elevationProfile": [
+      {
+        "label": "들머리",
+        "alt": 219
+      },
+      {
+        "label": "초입능선",
+        "alt": 467
+      },
+      {
+        "label": "중간안부",
+        "alt": 724
+      },
+      {
+        "label": "정상",
+        "alt": 996
+      },
+      {
+        "label": "하산기점",
+        "alt": 251
+      }
+    ],
+    "courses": [
+      {
+        "name": "희양산 대표 원점회귀 코스",
+        "distance": "8.3 km",
+        "duration": "4시간 30분",
+        "note": "충청 권역 대표 탐방로"
+      }
+    ],
+    "checklist": [
+      "접지력 좋은 등산화",
+      "식수(1L 이상) 및 행동식",
+      "방풍/바람막이 재킷",
+      "구급 파우치 & 호루라기",
+      "트레킹 폴",
+      "여벌 양말 및 장갑"
+    ]
   }
 ];
 
